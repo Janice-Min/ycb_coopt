@@ -1,0 +1,78 @@
+# 실험 1-N(sym_gripper, 나란한) / 1-S(nonsym_gripper, 엇갈린) 공통 설정
+# 경로는 이 파일이 있는 폴더 기준 상대 경로 또는 절대 경로.
+
+ycb_dir: 'C:\Users\User\Desktop\ycb'   # ← 78개 YCB xml/urdf가 있는 폴더로 바꾸세요
+cache_dir: "objects_cache"             # prepare_objects.py 결과 (물체 형상, 파지 후보)
+runs_dir: "runs"                        # 최적화 결과
+
+templates:
+  sym: "sym_gripper.xml"        # 실험 1-N: 두 손가락이 같은 평면 (기존 bare_gripper)
+  nonsym: "nonsym_gripper.xml"  # 실험 1-S: 손가락이 z ±12 mm 엇갈림 (기존 design0009)
+
+object:
+  mass: 0.3                         # 모든 물체 질량 고정 (kg). 0.1로 바꾸려면 여기만
+  friction: [1.0, 0.005, 0.0001]
+
+sim:
+  F_pull: 20.0          # pulley 장력 (N)
+  ramp: 0.3             # 0 → F_pull 올리는 시간 (s)
+  settle: 0.5           # 닫은 뒤 정착 (s)
+  hold_ramp: 0.1        # (책상 없이 할 때) 중력 켜는 시간 (s)
+  closing_support: table  # table: 물체를 책상(안정 자세)에 놓고 중력 받는 상태로 닫은 뒤 책상을 치움(=들기)
+                          # free : 중력 없이 떠 있는 물체를 닫고 나서 중력 켬
+  hold_dirs_max: 2        # 들 수 있는 방향(책상 방향) 후보 수: 손가락 평면 안 중력부터 시도
+  hold_time: 1.0        # 들어 올린 상태 유지 시험 (s)
+  hold_g: 9.81
+  slip_mm: 10.0         # 유지 실패 기준: 이동
+  rot_deg: 15.0         #                회전
+  solreflimit: [0.002, 1.0]   # 관절 한계를 단단하게 (기본값이면 한계를 수 도 넘음)
+  depth_offsets_mm: auto      # auto: 가장 깊은 파지 r0부터 손끝까지 depth_auto_step_mm 간격
+  depth_auto_step_mm: 15.0    #       (작은 물체는 손끝 쪽에서 잡아야 책상에 손가락이 안 닿음)
+  depth_max_n: 6
+  depth_backoff_mm: 2.0
+  depth_step_mm: 4.0
+  penetration_tol_mm: 0.5
+  contact_tol_mm: 1.5         # 예상 접촉 판정 거리
+  table_filter: true          # 책상 위 안정 자세에서 책상을 뚫지 않고 접근 가능한 파지만
+  table_clearance_mm: 2.0
+  default_gravity_palm: [-1, 0, 0]   # 책상 정보가 없을 때 중력 방향(palm 기준): 위에서 아래로 집는 경우
+
+plan:                   # 1단계: 시뮬레이션 전에 접촉점 예측 (기구학 닫힘)
+  step_deg: 1.0
+  roll: false           # true: distal이 먼저 닿아도 proximal을 더 돌림 (낙관적). 기본: 그 손가락은 멈춤
+  mu: 0.5               # 파지 품질(epsilon) 계산용 마찰 (보수적으로)
+  cone_edges: 8
+  k_max_train: 4        # 물체당 동역학 시뮬레이션 최대 개수 (예측 순위 상위부터, env 성공하면 중단)
+  k_max_test: 6
+
+score:
+  w_tip: 0.2
+  lambda_f: 0.01        # 자세 관용도 f (예측 기준) 가중치
+
+candidates:
+  slab_half_mm: 22.0    # 손가락이 차지하는 z 범위 (엇갈린 배치 기준, 나란한 배치에도 사용)
+  long_object_mm: 80.0  # 관절축 방향으로 이보다 길면 s = ±0.25 L 위치도 후보
+  s_frac: 0.25
+  n_surface: 4000
+  n_test_perturb: 4
+  n_test_random: 4
+  perturb_mm: 5.0
+  perturb_deg: 10.0
+  seed: 0
+
+design_space:           # 실험 1 변수 (CMA-ES는 [0,1] 정규화 공간에서 탐색)
+  L_total_mm: [80.0, 150.0]
+  ratio: [0.3, 0.7]
+  G_mm: [50.0, 150.0]
+  th_open_deg: [10.0, 45.0]
+
+x0:                     # 시작점 = design0009 기구학 (두 배치 공통)
+  L_total_mm: 101.4166667
+  ratio: 0.5980
+  G_mm: 55.25
+  th_open_deg: 25.1084
+
+cmaes:
+  sigma0: 0.25
+  popsize: 8
+  budget: 270           # seed당 설계 평가 수 (약 34세대)

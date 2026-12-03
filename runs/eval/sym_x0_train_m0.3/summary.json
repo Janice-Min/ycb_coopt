@@ -1,0 +1,29 @@
+{
+ "J": 0.12132680769230769,
+ "C_env": 5,
+ "C_any": 26,
+ "coverage": 0.11794871794871795,
+ "f_mean": 0.33780897435897445,
+ "n_sim": 440,
+ "n_error": 0,
+ "cpu_s": 28.3,
+ "layout": "sym",
+ "design": {
+  "L_total_mm": 101.4166667,
+  "ratio": 0.598,
+  "G_mm": 55.25,
+  "th_open_deg": 25.1084
+ },
+ "set": "train",
+ "mass": 0.3,
+ "wall_s": 4.2,
+ "config_hash": "43b4697a0f",
+ "overshoot_max_deg": 0.07,
+ "best_outcome_counts": {
+  "slip": 46,
+  "tip": 21,
+  "env": 5,
+  "finger_block": 4,
+  "no_feasible": 2
+ }
+}
