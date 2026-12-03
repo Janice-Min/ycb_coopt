@@ -15,9 +15,10 @@ import traceback
 import numpy as np
 
 from . import geometry as geo
-from .config import design_to_K
+from .config import design_to_K, pad_params
 from .gripper import GripperTemplate
 from .objects import load_pickle, object_snippet
+from .pads import build_pad_geoms
 from .sim import Scene
 
 _W = {}   # 작업 프로세스 전역 상태
@@ -36,6 +37,15 @@ def init_worker(cfg, layout, cand_set):
     _W["k_max"] = cfg["plan"]["k_max_test" if cand_set == "test" else "k_max_train"]
 
 
+def gripper_xml(design, cfg, keep_object=False, tmpl=None):
+    """설계(기구학 + 있으면 패드) → 그리퍼 XML (keep_object=False면 물체 자리는 비워 둠)."""
+    t = tmpl or _W["tmpl"]
+    K = design_to_K(design)
+    pp = pad_params(design, cfg)
+    pg = build_pad_geoms(pp[0], pp[1], K, t.r_link, t.q2_max, cfg["pad"]) if pp else None
+    return t.build_xml(K, cfg["sim"], keep_object=keep_object, pad_geoms=pg)
+
+
 def eval_object(task):
     """task = (design_id, design dict, 물체 이름, 상세 기록 여부)"""
     did, design, name, detail = task
@@ -43,7 +53,7 @@ def eval_object(task):
     t0 = time.time()
     try:
         K = design_to_K(design)
-        xml = _W["tmpl"].insert_object(_W["tmpl"].build_xml(K, cfg["sim"]), *_W["snip"][name])
+        xml = _W["tmpl"].insert_object(gripper_xml(design, cfg), *_W["snip"][name])
         sc = Scene(xml, _W["objs"][name], cfg, K["L_p"] + K["L_d"])
         path = sc.free_path()
         rows = []

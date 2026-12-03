@@ -3,6 +3,8 @@
     python view_grasp.py --layout sym --x0 --object apple                     # 그 물체 최고 파지 자동 선택
     python view_grasp.py --layout sym --design runs/exp1/sym/seed00/best.json --object mug
     python view_grasp.py --layout nonsym --x0 --object banana --rank 2        # 예측 순위 3번째 후보
+    python view_grasp.py --layout sym --design runs/exp3/sym/seed00/best.json --object mug   # 패드 포함 설계
+    python view_grasp.py --layout sym --x0 --flat 6 --object mug             # design0009 + 평평한 패드 6 mm
     python view_grasp.py ... --no-viewer                                       # 화면 없이 결과만
 """
 import argparse
@@ -14,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from coopt import evaluate as ev  # noqa: E402
 from coopt import geometry as geo  # noqa: E402
-from coopt.config import describe, design_to_K, load_config  # noqa: E402
+from coopt.config import describe, design_to_K, flat_pad, load_config  # noqa: E402
 from coopt.sim import Scene  # noqa: E402
 
 
@@ -28,6 +30,7 @@ def main():
     ap.add_argument("--object", required=True)
     ap.add_argument("--set", default="train", choices=["train", "test"])
     ap.add_argument("--rank", type=int, default=None, help="예측 순위 n번째(0부터) 후보. 없으면 시뮬레이션 최고")
+    ap.add_argument("--flat", type=float, help="평평한 패드(mm)를 붙여서 보기")
     ap.add_argument("--no-viewer", action="store_true")
     ap.add_argument("--slow", type=float, default=1.0, help="1이면 실시간")
     args = ap.parse_args()
@@ -38,6 +41,8 @@ def main():
     else:
         with open(args.design, encoding="utf-8") as f:
             design = json.load(f)["design"]
+    if args.flat is not None:
+        design.update(flat_pad(args.flat))
     ev.init_worker(cfg, args.layout, args.set)
     print(f"{args.layout} / {describe(design)} / {args.object}")
     res = ev.eval_object((0, design, args.object, True))
@@ -55,7 +60,7 @@ def main():
     print(f"예측 접촉점 (palm 좌표 mm, 물체를 미는 방향): {pick.get('pred_contacts')}")
 
     K = design_to_K(design)
-    xml = ev._W["tmpl"].insert_object(ev._W["tmpl"].build_xml(K, cfg["sim"]), *ev._W["snip"][args.object])
+    xml = ev._W["tmpl"].insert_object(ev.gripper_xml(design, cfg), *ev._W["snip"][args.object])
     sc = Scene(xml, ev._W["objs"][args.object], cfg, K["L_p"] + K["L_d"])
     c = ev._W["cands"][args.object][pick["cand"]]
     R = geo.frame_R_pb(c["a"], c["n"])

@@ -158,11 +158,41 @@ def make_test_candidates(surface, train, ccfg, rng):
     return out
 
 
-def epsilon_quality(contacts, com, mu, rho, n_edges=8):
+def reduce_contacts(contacts, merge=0.003, max_n=8):
+    """가까운 접촉(merge m 이내)을 합치고, 많으면 서로 먼 max_n개만 남긴다 (6차원 껍질 계산 시간 때문)."""
+    if len(contacts) <= 1:
+        return contacts
+    P = np.array([c[0] for c in contacts])
+    N = np.array([c[1] / np.linalg.norm(c[1]) for c in contacts])
+    key = np.floor(P / merge).astype(int)
+    groups = {}
+    for i, k in enumerate(map(tuple, key)):
+        groups.setdefault(k, []).append(i)
+    P2, N2 = [], []
+    for idx in groups.values():
+        n = N[idx].sum(axis=0)
+        if np.linalg.norm(n) < 1e-9:
+            continue
+        P2.append(P[idx].mean(axis=0))
+        N2.append(n / np.linalg.norm(n))
+    P2, N2 = np.array(P2), np.array(N2)
+    if len(P2) > max_n:   # farthest point sampling
+        sel = [int(np.argmax(np.linalg.norm(P2 - P2.mean(axis=0), axis=1)))]
+        d = np.linalg.norm(P2 - P2[sel[0]], axis=1)
+        while len(sel) < max_n:
+            k = int(np.argmax(d))
+            sel.append(k)
+            d = np.minimum(d, np.linalg.norm(P2 - P2[k], axis=1))
+        P2, N2 = P2[sel], N2[sel]
+    return list(zip(P2, N2))
+
+
+def epsilon_quality(contacts, com, mu, rho, n_edges=8, max_contacts=8):
     """Ferrari–Canny epsilon (L1). contacts: [(점, 물체를 미는 방향 단위벡터)] (palm 좌표).
 
     원점이 wrench 볼록 껍질 밖이면(force closure 아님) 0.
     """
+    contacts = reduce_contacts(contacts, max_n=max_contacts)
     if len(contacts) < 2:
         return 0.0
     W = []

@@ -47,7 +47,12 @@ class Scene:
         for g in self.grip_geoms:
             c = self.R_wp.T @ (self.d.geom_xpos[g] - self.palm_pos)
             R = self.R_wp.T @ self.d.geom_xmat[g].reshape(3, 3)
-            self.grip_open.append((int(m.geom_type[g]), c, R, m.geom_size[g].copy(), float(m.geom_rbound[g])))
+            extra = float(m.geom_rbound[g])
+            if m.geom_type[g] == mujoco.mjtGeom.mjGEOM_MESH:   # 패드 타일: 꼭짓점 (palm 좌표)
+                mid = int(m.geom_dataid[g])
+                a_, n_ = int(m.mesh_vertadr[mid]), int(m.mesh_vertnum[mid])
+                extra = m.mesh_vert[a_:a_ + n_] @ R.T + c
+            self.grip_open.append((int(m.geom_type[g]), c, R, m.geom_size[g].copy(), extra))
         # 가상 책상 (mocap 상자). 평소에는 충돌 끄고 멀리 둠.
         self.table_geom = m.geom("table_geom").id
         self.table_mocap = int(m.body_mocapid[m.body("table").id])
@@ -174,6 +179,8 @@ class Scene:
                 v = cu - az * s[1] - s[0] * np.sqrt(np.clip(1 - az * az, 0, None))
             elif t == mujoco.mjtGeom.mjGEOM_SPHERE:
                 v = cu - s[0]
+            elif t == mujoco.mjtGeom.mjGEOM_MESH:
+                v = (U @ rb.T).min(axis=1)
             else:
                 v = cu - rb
             best = np.minimum(best, v)
@@ -282,35 +289,39 @@ class Scene:
         kind = classify(touched)
         com_p = R_pb @ self.obj["com"] + p_pb
         rho = np.max(np.linalg.norm(self.pts @ R_pb.T + p_pb - com_p, axis=1))
-        eps = geo.epsilon_quality(contacts, com_p, pc["mu"], rho, pc["cone_edges"])
+        eps = 0.0 if kind == "fail" else geo.epsilon_quality(
+            contacts, com_p, pc["mu"], rho, pc["cone_edges"], pc.get("max_contacts", 6))
         return dict(kind=kind, eps=eps, touched=sorted(f"{f[0]}{i+1}" for f, i in touched),
                     q={f: st[f]["q"].tolist() for f in FINGERS},
                     ends={f: st[f]["end"] for f in FINGERS},
                     contacts=[(np.round(p * 1000, 1).tolist(), np.round(nv, 3).tolist()) for p, nv in contacts])
 
     def _contacts_by_distance(self):
-        """링크-물체 최근접점 (거리 < contact_tol). 반환 [(점, 물체를 미는 방향)] (palm 좌표)."""
+        """링크(패드 포함)-물체 근접 접촉 (거리 < contact_tol). 반환 [(점, 물체를 미는 방향)] (palm 좌표).
+        물체 geom margin을 잠깐 contact_tol로 키워 mj_collision이 가까운 쌍도 내도록 한다."""
         m, d = self.m, self.d
         tolc = self.cfg["sim"]["contact_tol_mm"] / 1000
-        ft = np.zeros(6)
-        contacts, touched = [], set()
-        for key, lg in self.link_geom.items():
-            a = d.geom_xpos[lg]
-            ax = d.geom_xmat[lg].reshape(3, 3)[:, 2]
-            hl = m.geom_size[lg][1]
-            for og in self.obj_geoms:
-                dist = mujoco.mj_geomDistance(m, d, lg, og, tolc + 0.002, ft)
-                if dist < tolc:
-                    pl = ft[:3]
-                    t = np.clip((pl - a) @ ax, -hl, hl)
-                    nrm = pl - (a + t * ax)
-                    nn = np.linalg.norm(nrm)
-                    if nn < 1e-9:
-                        continue
-                    pw = self.R_wp.T @ (pl - self.palm_pos)
-                    contacts.append((pw, self.R_wp.T @ (nrm / nn)))
-                    touched.add(key)
-        return contacts, touched
+        old = m.geom_margin[self.obj_geoms].copy()
+        m.geom_margin[self.obj_geoms] = tolc
+        try:
+            mujoco.mj_kinematics(m, d)
+            mujoco.mj_collision(m, d)
+            contacts, touched = [], set()
+            for k in range(d.ncon):
+                b1 = m.geom_bodyid[d.contact.geom[k, 0]]
+                b2 = m.geom_bodyid[d.contact.geom[k, 1]]
+                if self.obj_body not in (b1, b2):
+                    continue
+                other = b1 if b2 == self.obj_body else b2
+                if other not in self.link_body:
+                    continue
+                nrm = d.contact.frame[k, :3].copy()     # geom1 → geom2
+                f_obj = nrm if b2 == self.obj_body else -nrm
+                contacts.append((self.R_wp.T @ (d.contact.pos[k] - self.palm_pos), self.R_wp.T @ f_obj))
+                touched.add(self.link_body[other])
+            return contacts, touched
+        finally:
+            m.geom_margin[self.obj_geoms] = old
 
     # ---------- 4) 동역학 시뮬레이션 ----------
     def simulate(self, R_pb, p_pb, table, viewer=None, realtime=False):

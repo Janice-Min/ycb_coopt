@@ -1,7 +1,8 @@
-# 실험 1-N(sym_gripper, 나란한) / 1-S(nonsym_gripper, 엇갈린) 공통 설정
+# 실험 1·2·3 × sym(나란한) / nonsym(엇갈린) 공통 설정
+# (예전 파일에 pad·cmaes 실험별 값이 없어도 동작: 없는 값은 코드 기본값)
 # 경로는 이 파일이 있는 폴더 기준 상대 경로 또는 절대 경로.
 
-ycb_dir: 'C:\Users\User\Desktop\ycb'   # ← 78개 YCB xml/urdf가 있는 폴더로 바꾸세요
+ycb_dir: "C:/Users/User/Desktop/ycb"   # ← 78개 YCB xml/urdf가 있는 폴더로 바꾸세요
 cache_dir: "objects_cache"             # prepare_objects.py 결과 (물체 형상, 파지 후보)
 runs_dir: "runs"                        # 최적화 결과
 
@@ -41,7 +42,8 @@ plan:                   # 1단계: 시뮬레이션 전에 접촉점 예측 (기�
   step_deg: 1.0
   roll: false           # true: distal이 먼저 닿아도 proximal을 더 돌림 (낙관적). 기본: 그 손가락은 멈춤
   mu: 0.5               # 파지 품질(epsilon) 계산용 마찰 (보수적으로)
-  cone_edges: 8
+  cone_edges: 6
+  max_contacts: 6       # epsilon 계산 전 가까운 접촉을 합치고 서로 먼 6개만 (6차원 껍질 계산 시간)
   k_max_train: 4        # 물체당 동역학 시뮬레이션 최대 개수 (예측 순위 상위부터, env 성공하면 중단)
   k_max_test: 6
 
@@ -72,7 +74,22 @@ x0:                     # 시작점 = design0009 기구학 (두 배치 공통)
   G_mm: 55.25
   th_open_deg: 25.1084
 
+pad:                    # 실험 2·3 패드 (proximal·distal 각각, 두 손가락은 같은 패드를 거울 대칭으로)
+  generator: simple     # simple: 아래 4개 값 / shape_e: shape_e_pad.py의 heightmap() (연결용 틀)
+  h_mm: [0.0, 10.0]     # h0, h1, h2: palm 쪽 끝 / 가운데 / 손끝 쪽 끝 높이 (capsule 표면 위, 2차 곡선)
+  groove_mm: [-4.0, 4.0]  # 폭 방향: +면 가장자리가 높음(오목, 감싸기), -면 가운데가 높음(볼록)
+  min_h_mm: 1.0         # 이보다 낮은 곳은 패드 없음 (모든 높이가 낮으면 사실상 패드 없음도 표현됨)
+  width_mm: 20.0
+  embed_mm: 3.0         # 패드 뒷면이 capsule 안으로 들어가는 깊이 (링크에 붙어 있게)
+  joint1_clear_mm: 3.0  # proximal 패드는 관절 1에서 r + 이 값부터
+  tip_clear_mm: 2.0     # distal 패드는 링크 끝 - 이 값까지
+  chamfer_c_mm: 1.0     # 관절 2 규칙 s >= t·tan(φ/2) + c/cos(φ/2)의 c (패드마다; 두 패드 사이는 2c)
+  n_u: 6                # 볼록 타일 수 (길이 방향)
+  n_v: 3                #               (폭 방향)
+  x0: {h0: 5.0, h1: 5.0, h2: 5.0, groove: 0.0}   # 실험 2·3 시작 패드 (평평 5 mm)
+  flat_sweep_mm: [2.0, 4.0, 6.0, 8.0, 10.0]      # 실험 2 대조군: 평평한 패드 두께
+
 cmaes:
   sigma0: 0.25
-  popsize: 8
-  budget: 270           # seed당 설계 평가 수 (약 34세대)
+  popsize: {1: 8, 2: 10, 3: 11}      # 4 + floor(3 ln n)
+  budget: {1: 270, 2: 530, 3: 800}   # seed당 설계 평가 수. 순차(1+2) = 동시(3) = 800

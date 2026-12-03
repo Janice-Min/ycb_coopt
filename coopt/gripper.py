@@ -48,6 +48,8 @@ class GripperTemplate:
         root = ET.fromstring(self.text)
         self.K0 = self._read_K(root)
         self.off = self._read_offsets(root, self.K0)
+        self.r_link = float(_vec(_find(root, "geom", "upper_green_link").get("size"))[0])
+        self.q2_max = float(abs(_vec(_find(root, "joint", "joint2").get("range"))).max())
 
     # ---- 템플릿에서 현재 설계값과 관계식 읽기 ----
     @staticmethod
@@ -72,7 +74,8 @@ class GripperTemplate:
                     springref=float(j1.get("springref")) + K["th_open"])
 
     # ---- 설계 적용 ----
-    def build_xml(self, K, sim_cfg=None, keep_object=False):
+    def build_xml(self, K, sim_cfg=None, keep_object=False, pad_geoms=None):
+        """pad_geoms: [(link body 이름, geom 이름, 꼭짓점, 면)] (coopt.pads.build_pad_geoms)."""
         root = ET.fromstring(self.text)
         o = self.off
         Lp, Ld, G, th = K["L_p"], K["L_d"], K["G"], K["th_open"]
@@ -115,6 +118,18 @@ class GripperTemplate:
                 q = _vec(key.get("qpos"))
                 q[0], q[2] = -th, th
                 key.set("qpos", _fmt(q))
+
+        if pad_geoms:
+            asset = root.find("asset")
+            if asset is None:
+                asset = ET.Element("asset")
+                root.insert(1, asset)
+            for body, gname, V, F in pad_geoms:
+                ET.SubElement(asset, "mesh", name=f"{gname}_m",
+                              vertex=" ".join(f"{x:.7g}" for x in V.ravel()),
+                              face=" ".join(str(int(i)) for i in F.ravel()))
+                ET.SubElement(_find(root, "body", body), "geom", name=gname, type="mesh",
+                              mesh=f"{gname}_m", rgba="0.95 0.75 0.2 1", density="1100")
 
         if sim_cfg is not None and sim_cfg.get("solreflimit"):
             for f in FINGERS:

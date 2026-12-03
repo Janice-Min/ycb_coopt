@@ -1,4 +1,4 @@
-"""실험 1-N(sym) vs 1-S(nonsym) 비교와 배치 결정.
+"""실험 1만으로 본 sym vs nonsym 비교 (패드 없음). 2×2 전체 비교는 compare.py.
 
     python compare_exp1.py
     python compare_exp1.py --min-objects 3 --alpha 0.05
