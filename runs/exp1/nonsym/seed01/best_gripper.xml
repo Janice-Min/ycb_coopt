@@ -25,43 +25,43 @@
     <body name="palm" pos="0.0000000 0.0000000 0.1600000">
       
       
-      <geom name="palm_geom" type="box" pos="0.0145000 0.0000000 0.0000000" size="0.0155 0.0501237542 0.0245" rgba="0.4 0.4 0.45 0.2" />
-      <geom name="joint1_pin" class="pin" pos="0 0.0401237542 0.012" />
-      <geom name="joint3_pin" class="pin" pos="0 -0.0401237542 -0.012" />
-      <geom name="joint1_wrap" class="wrap" pos="0 0.0401237542 0.012" size="0.006 0.003" />
-      <geom name="joint3_wrap" class="wrap" pos="0 -0.0401237542 -0.012" size="0.006 0.003" />
-      <site name="joint1_side" pos="0 0.0281237542 0.012" />
-      <site name="joint3_side" pos="0 -0.0281237542 -0.012" />
-      <site name="palm_up" pos="0.008 0.0341237542 0.012" />
-      <site name="palm_lo" pos="0.008 -0.0341237542 -0.012" />
+      <geom name="palm_geom" type="box" pos="0.0145000 0.0000000 0.0000000" size="0.0155 0.0498136861 0.0245" rgba="0.4 0.4 0.45 0.2" />
+      <geom name="joint1_pin" class="pin" pos="0 0.0398136861 0.012" />
+      <geom name="joint3_pin" class="pin" pos="0 -0.0398136861 -0.012" />
+      <geom name="joint1_wrap" class="wrap" pos="0 0.0398136861 0.012" size="0.006 0.003" />
+      <geom name="joint3_wrap" class="wrap" pos="0 -0.0398136861 -0.012" size="0.006 0.003" />
+      <site name="joint1_side" pos="0 0.0278136861 0.012" />
+      <site name="joint3_side" pos="0 -0.0278136861 -0.012" />
+      <site name="palm_up" pos="0.008 0.0338136861 0.012" />
+      <site name="palm_lo" pos="0.008 -0.0338136861 -0.012" />
       <geom name="pulley_vis" type="cylinder" pos="0.036 0 0" size="0.006 0.003" contype="0" conaffinity="0" rgba="0.9 0.8 0.1 1" />
       <site name="pulley" pos="0.042 0 0" />
-      <body name="upper_link1" pos="0 0.0401237542 0.012">
-        <joint name="joint1" range="-0.585836899 1.4" stiffness="0.0107245099833" springref="-0.635836899" solreflimit="0.002 1" />
-        <geom name="upper_green_link" type="capsule" fromto="0 0 0 -0.0686684182 0 0" size="0.010" rgba="0.10 0.55 0.78 1" />
-        <site name="upper_prox_top" pos="-0.0646684182 -0.004 0" />
+      <body name="upper_link1" pos="0 0.0398136861 0.012">
+        <joint name="joint1" range="-0.678672913 1.4" stiffness="0.0107245099833" springref="-0.728672913" solreflimit="0.002 1" />
+        <geom name="upper_green_link" type="capsule" fromto="0 0 0 -0.0672770163 0 0" size="0.010" rgba="0.10 0.55 0.78 1" />
+        <site name="upper_prox_top" pos="-0.0632770163 -0.004 0" />
         <site name="upper_prox_bot" pos="-0.0040000 -0.0060000 0.0000000" />
-        <geom name="joint2_pin" class="pin" pos="-0.0686684182 0 0" />
-        <body name="upper_link2" pos="-0.0686684182 0 0">
+        <geom name="joint2_pin" class="pin" pos="-0.0672770163 0 0" />
+        <body name="upper_link2" pos="-0.0672770163 0 0">
           <joint name="joint2" range="-0 1.5" stiffness="0.000500423768821" springref="-0.499999999999" solreflimit="0.002 1" />
-          <geom name="upper_red_link" type="capsule" fromto="0 0 0 -0.051488882 0 0" size="0.010" rgba="0.10 0.55 0.78 1" />
+          <geom name="upper_red_link" type="capsule" fromto="0 0 0 -0.0499481691 0 0" size="0.010" rgba="0.10 0.55 0.78 1" />
           <geom name="joint2_wrap" class="wrap" size="0.004 0.003" />
           <site name="joint2_side" pos="0 -0.008000 0" />
-          <site name="upper_tip" pos="-0.049488882 -0.004 0" />
+          <site name="upper_tip" pos="-0.0479481691 -0.004 0" />
         </body>
       </body>
-      <body name="lower_link1" pos="0 -0.0401237542 -0.012">
-        <joint name="joint3" range="-1.4 0.585836899" stiffness="0.0107245099833" springref="0.635836899" solreflimit="0.002 1" />
-        <geom name="lower_green_link" type="capsule" fromto="0 0 0 -0.0686684182 0 0" size="0.010" rgba="0.98 0.56 0.15 1" />
-        <site name="lower_prox_top" pos="-0.0646684182 0.004 0" />
+      <body name="lower_link1" pos="0 -0.0398136861 -0.012">
+        <joint name="joint3" range="-1.4 0.678672913" stiffness="0.0107245099833" springref="0.728672913" solreflimit="0.002 1" />
+        <geom name="lower_green_link" type="capsule" fromto="0 0 0 -0.0672770163 0 0" size="0.010" rgba="0.98 0.56 0.15 1" />
+        <site name="lower_prox_top" pos="-0.0632770163 0.004 0" />
         <site name="lower_prox_bot" pos="-0.0040000 0.0060000 0.0000000" />
-        <geom name="joint4_pin" class="pin" pos="-0.0686684182 0 0" />
-        <body name="lower_link2" pos="-0.0686684182 0 0">
+        <geom name="joint4_pin" class="pin" pos="-0.0672770163 0 0" />
+        <body name="lower_link2" pos="-0.0672770163 0 0">
           <joint name="joint4" range="-1.5 0" stiffness="0.000500423768821" springref="0.499999999999" solreflimit="0.002 1" />
-          <geom name="lower_red_link" type="capsule" fromto="0 0 0 -0.051488882 0 0" size="0.010" rgba="0.98 0.56 0.15 1" />
+          <geom name="lower_red_link" type="capsule" fromto="0 0 0 -0.0499481691 0 0" size="0.010" rgba="0.98 0.56 0.15 1" />
           <geom name="joint4_wrap" class="wrap" size="0.004 0.003" />
           <site name="joint4_side" pos="0 0.008000 0" />
-          <site name="lower_tip" pos="-0.049488882 0.004 0" />
+          <site name="lower_tip" pos="-0.0479481691 0.004 0" />
         </body>
       </body>
     </body>
@@ -96,6 +96,6 @@
     <motor name="pulley_pull" tendon="tendon" gear="-0.5" ctrlrange="0 20" />
   </actuator>
   <keyframe>
-    <key name="open" qpos="-0.585836899 -0 0.585836899 0 -0.075 0 0.16 1 0 0 0" />
+    <key name="open" qpos="-0.678672913 -0 0.678672913 0 -0.075 0 0.16 1 0 0 0" />
   </keyframe>
 </mujoco>

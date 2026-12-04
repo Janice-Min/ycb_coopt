@@ -3,7 +3,16 @@
  "layout": "sym",
  "seed": 2,
  "budget": 270,
- "config_hash": "43b4697a0f",
+ "popsize": 8,
+ "variables": [
+  "L_total_mm",
+  "ratio",
+  "G_mm",
+  "th_open_deg"
+ ],
+ "base_design": {},
+ "base_from": null,
+ "config_hash": "c4dcc1775b",
  "config": "C:\\Users\\User\\Desktop\\BEAR_lab\\ycb_coopt\\config_exp1.yaml",
  "objects": [
   "a_colored_wood_blocks",
@@ -86,40 +95,12 @@
   "wood_block"
  ],
  "n_objects": 78,
- "x0": {
-  "L_total_mm": 101.4166667,
-  "ratio": 0.598,
-  "G_mm": 55.25,
-  "th_open_deg": 25.1084
- },
- "design_space": {
-  "L_total_mm": [
-   80.0,
-   150.0
-  ],
-  "ratio": [
-   0.3,
-   0.7
-  ],
-  "G_mm": [
-   50.0,
-   150.0
-  ],
-  "th_open_deg": [
-   10.0,
-   45.0
-  ]
- },
- "cmaes": {
-  "sigma0": 0.25,
-  "popsize": 8,
-  "budget": 270
- },
+ "pad": null,
  "versions": {
   "python": "3.11.9",
   "numpy": "2.4.6",
   "mujoco": "3.3.7",
   "cma": "4.5.0"
  },
- "started": "2026-12-03 17:54:57"
+ "started": "2026-12-04 05:01:20"
 }

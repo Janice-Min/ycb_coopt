@@ -1,12 +1,12 @@
 {
- "J": 0.12132680769230769,
- "C_env": 5,
- "C_any": 26,
- "coverage": 0.11794871794871795,
- "f_mean": 0.33780897435897445,
- "n_sim": 440,
+ "J": 0.11618476923076919,
+ "C_env": 4,
+ "C_any": 28,
+ "coverage": 0.11282051282051278,
+ "f_mean": 0.3364256410256411,
+ "n_sim": 439,
  "n_error": 0,
- "cpu_s": 28.3,
+ "cpu_s": 23.5,
  "layout": "sym",
  "design": {
   "L_total_mm": 101.4166667,
@@ -16,14 +16,15 @@
  },
  "set": "train",
  "mass": 0.3,
- "wall_s": 4.2,
- "config_hash": "43b4697a0f",
+ "wall_s": 4.0,
+ "config_hash": "c4dcc1775b",
  "overshoot_max_deg": 0.07,
  "best_outcome_counts": {
-  "slip": 46,
-  "tip": 21,
-  "env": 5,
-  "finger_block": 4,
-  "no_feasible": 2
+  "slip": 42,
+  "tip": 24,
+  "env": 4,
+  "finger_block": 5,
+  "no_feasible": 2,
+  "no_contact": 1
  }
 }

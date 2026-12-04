@@ -1,17 +1,19 @@
 {
- "eval_id": 257,
- "gen": 32,
+ "eval_id": 244,
+ "gen": 30,
+ "label": "cma",
  "design": {
-  "L_total_mm": 107.16139788075816,
-  "ratio": 0.6578183618361508,
-  "G_mm": 79.95753570568415,
-  "th_open_deg": 35.90648334767312
+  "L_total_mm": 93.28519097773605,
+  "ratio": 0.6740387686545709,
+  "G_mm": 76.8161809492228,
+  "th_open_deg": 27.112131321919296
  },
- "J": 0.2844601153846154,
- "C_env": 20,
- "C_any": 30,
- "coverage": 0.28205128205128205,
+ "J": 0.23351455128205129,
+ "C_env": 14,
+ "C_any": 34,
+ "coverage": 0.23076923076923078,
+ "experiment": "exp1",
  "layout": "nonsym",
  "seed": 0,
- "describe": "L_p 70.5 / L_d 36.7 mm, G 80.0 mm, th_open 35.9 deg"
+ "describe": "L_p 62.9 / L_d 30.4 mm, G 76.8 mm, th_open 27.1 deg"
 }
