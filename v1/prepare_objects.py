@@ -1,4 +1,4 @@
-"""YCB 폴더 → 물체 캐시 + 파지 후보(학습/시험) + objects.csv.
+﻿"""YCB 폴더 → 물체 캐시 + 파지 후보(학습/시험) + objects.csv.
 
     python prepare_objects.py --config config_exp1.yaml
     python prepare_objects.py --config config_exp1.yaml --only apple banana   # 일부만 (빠른 확인)
@@ -16,7 +16,7 @@ import os
 import sys
 import time
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import mujoco
 import numpy as np

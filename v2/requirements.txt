@@ -1,0 +1,11 @@
+# YCB 그리퍼 최적화 v2 (v1과 같은 버전). v1 결과는 mujoco 3.3.7로 만들었으므로 같은 버전으로 고정.
+mujoco==3.3.7
+numpy>=1.26
+scipy>=1.11
+cma>=4.0
+pyyaml>=6.0
+matplotlib>=3.7
+pillow>=10.0
+# 녹화(view_run.py --record, view_seeds.py --record)
+imageio>=2.31
+imageio-ffmpeg>=0.4

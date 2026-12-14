@@ -1,0 +1,160 @@
+# v2 실험 공통 설정 — "YCB 그리퍼 최적화 실험 설계 v2" 문서 기준
+# 경로는 이 파일이 있는 폴더(v2/) 기준 상대 경로 또는 절대 경로. v1 파일은 옆의 v1/ 폴더에서 읽기만 한다.
+# 파일럿(pilot.py) 뒤에 trials.R, score.k, budget을 확정하고 이 파일을 커밋한 다음 본 실행을 시작한다.
+
+v1_cache_dir: "../v1/objects_cache"   # v1 prepare_objects.py 결과 (물체 충돌 형상·질량 특성) — 입력
+cache_dir: "cache"                 # prepare_v2.py 결과 (자연 놓임 자세, 학습·검증·시험 후보, 범주)
+runs_dir: "runs"                   # 최적화·선택·분석 결과
+objects_csv: "../v1/objects.csv"      # 물체 목록 (78종 모두 사용, include 열은 보지 않음)
+
+templates:
+  sym: "../v1/sym_gripper.xml"        # 두 손가락이 같은 평면
+  nonsym: "../v1/nonsym_gripper.xml"  # 손가락이 z ±12 mm 엇갈림
+
+object:
+  mass: 0.3                        # 기준값. 시행마다 trials.mass_kg 범위에서 바뀜
+  friction: [1.0, 0.005, 0.0001]   # 기준값. 미끄럼 마찰은 시행마다 trials.mu 범위에서 바뀜
+
+sim:                               # v1과 같음
+  F_pull: 20.0
+  ramp: 0.3
+  settle: 0.5
+  hold_ramp: 0.1
+  closing_support: table
+  hold_time: 1.0
+  hold_g: 9.81
+  slip_mm: 10.0
+  rot_deg: 15.0
+  solreflimit: [0.002, 1.0]
+  depth_offsets_mm: auto
+  depth_auto_step_mm: 15.0
+  depth_max_n: 6
+  depth_backoff_mm: 2.0
+  depth_step_mm: 4.0
+  penetration_tol_mm: 0.5
+  contact_tol_mm: 1.5
+  table_filter: true
+  table_clearance_mm: 2.0
+  default_gravity_palm: [-1, 0, 0]
+
+plan:                              # 기구학 닫힘 예측 (v1과 같음)
+  step_deg: 1.0
+  roll: false
+  mu: 0.5
+  cone_edges: 6
+  max_contacts: 6
+
+score:
+  w_tip: 0.2                       # tip 유지 성공 점수 (env 유지 = 1)
+  lambda_f: 0.01                   # 예측 점수 평균 f (동점 정렬용)
+  k: 2                             # 학습: 자세마다 r_g 상위 k개 평균
+  extra_grasps: 1                  # 학습: 예측 순위 상위 k + extra개를 시뮬레이션 (파일럿 표로 정함)
+  eval_grasps: 5                   # 검증·시험: 자세마다 시뮬레이션할 파지 수 (k = 1..3을 모두 계산)
+  report_k: [1, 2, 3]
+  report_w_tip: [0.0, 0.2, 0.5]
+
+trials:                            # 파지 하나 = 섭동 시행 R회의 성공률
+  R: {train: 3, val: 5, test: 10}  # 파일럿 결과로 train을 3까지 낮출 수 있음
+  early_stop: true                 # 처음 2회가 모두 실패면 나머지 시행 생략 (r_g = 0)
+  pos_mm: 2.0                      # 그리퍼-물체 상대 위치 ±(3축)
+  rot_deg: 3.0                     # 상대 회전 ±(3축)
+  mu: [0.8, 1.2]                   # 물체 미끄럼 마찰
+  mass_kg: [0.2, 0.4]              # 물체 질량
+  seed: {train: 11, val: 22, test: 33}   # 공통 난수 seed (세트마다 다른 섭동)
+
+natural:                           # 자연 놓임 자세 (낙하 시뮬레이션)
+  n_drops: 200
+  drop_time_s: 3.0
+  floor_friction: 0.8
+  cluster_deg: 20.0                # 멈춘 자세의 책상 방향이 이 각도 안이면 같은 자세
+  family_mm: 2.0                   # 무게중심 높이가 이 안인 자세 = 한 묶음 (구르는 물체)
+  family_reps: 2                   # 한 묶음에서 쓰는 대표 자세 수
+  cum_pi: 0.8                      # π 큰 순으로 이 누적값까지
+  max_poses: 3                     # 물체당 최대 자세 수
+  seed: 0
+
+candidates:
+  approach: all                    # all: 책상 기준 위 + 45° 비스듬히 + 옆 (자세당 18방향, 책상 검사로 거름)
+                                   # top_side: 위·옆만 (10방향, 무작위 후보는 아래 두 범위 안)
+                                   # obb: v1식 물체 OBB 6방향 × 관절축
+  top_cone_deg: 30.0
+  side_band_deg: 20.0
+  slab_half_mm: 22.0
+  long_object_mm: 80.0
+  s_frac: 0.25
+  n_surface: 4000
+  val:  {n_perturb: 2, n_random: 2, perturb_mm: 5.0, perturb_deg: 10.0, seed: 1}
+  test: {n_perturb: 4, n_random: 4, perturb_mm: 5.0, perturb_deg: 10.0, seed: 2}
+
+categories:                        # OBB 치수 a >= b >= c (mm), 위에서부터 처음 맞는 규칙. 실행 전에 확정
+  small_a_mm: 35.0
+  flat_c_mm: 15.0                  # 평판: (c < 15 mm 이고 c < 0.25 b) 또는 c < 0.2 b
+  flat_c_over_b: 0.25
+  flat_ratio_only: 0.2
+  long_a_over_b: 3.0
+  box_fill: 0.9                    # 볼록 껍질 부피 / OBB 부피 (꽉 찬 상자 = 1)
+  sphere_a_over_c: 1.25
+  sphere_fill_max: 0.62            # 구 = π/6 ≈ 0.52
+  cyl_equal: 0.15                  # 두 치수가 15 % 안에서 같음
+  cyl_fill: [0.6, 0.82]            # 원통 = π/4 ≈ 0.79, 컵(원뿔대)은 0.6대
+  multi_piece: [chain, a_marbles, b_marbles]   # 수동 표시 (보고용). 조각이 떨어진 물체를 확인해 추가
+
+design_space:                      # 제안 범위 — 하드웨어 확인 뒤 확정
+  L_total_mm: [65.0, 150.0]
+  ratio: [0.3, 0.8]
+  G_mm: [50.0, 150.0]
+  th_open_deg: [10.0, 60.0]
+
+x0:                                # 시작점 = design0009 기구학
+  L_total_mm: 101.4166667
+  ratio: 0.5980
+  G_mm: 55.25
+  th_open_deg: 25.1084
+
+pad:
+  generator: simple
+  h_mm: [0.0, 15.0]                # v1 0–10
+  groove_mm: [-6.0, 6.0]           # v1 ±4
+  min_h_mm: 1.0
+  width_mm: 20.0
+  embed_mm: 3.0
+  joint1_clear_mm: 3.0
+  tip_clear_mm: 2.0
+  chamfer_c_mm: 1.0
+  n_u: 6
+  n_v: 3
+  x0: {h0: 5.0, h1: 5.0, h2: 5.0, groove: 0.0}   # 교대·동시 시작 패드 (평평 5 mm)
+  flat_sweep_mm: [2.0, 4.0, 6.0, 8.0, 10.0]      # 순차 P 단계 대조군
+  per_finger: {sym: false, nonsym: true}         # nonsym은 손가락별 패드 16변수
+
+budget: 1200                        # run 하나의 설계 평가 수 B (모든 방법이 정확히 같음)
+
+methods:
+  seq: {K_frac: 0.3375}            # K 270 → P 530 (B = 800)
+  alt: {rounds: 2, K_frac: 0.3375} # 라운드마다 K 135 → P 265 (B = 800)
+
+cmaes:
+  sigma0: 0.25
+  sigma0_late: 0.15                # 교대 2라운드부터
+  restart:                         # IPOP식 재시작
+    stall_gens: 30                 # 이 세대 동안
+    tol: 0.002                     # 최고 J가 이만큼도 안 오르면
+    min_sigma: 0.01                # 또는 sigma가 이보다 작아지면
+    popsize_factor: 2              # popsize를 이 배로, 지금까지의 최고 설계에서 다시 시작
+
+select:
+  top_n: 10                        # 학습 J 상위 몇 개를 검증 세트로 다시 평가할지
+  min_dist: 0.05                   # 정규화 공간에서 이보다 가까운 설계는 하나로 봄
+
+analysis:
+  budgets: [100, 200, 400, 600]    # 고정 예산 best-so-far (B는 자동 추가)
+  n_boot: 10000
+  min_objects: 1.0                 # 효과 판정: 차이가 물체 1개 이상
+  efficiency_ratio: 0.8            # 효율 판정: 도달 평가 수 중앙값이 20 % 이상 적음
+  alpha: 0.05
+
+robustness:                        # robustness.py의 큰 섭동
+  pos_mm: 5.0
+  rot_deg: 10.0
+  mu: [0.6, 1.4]
+  mass_kg: [0.1, 0.5]

@@ -1,4 +1,4 @@
-"""파지 하나를 MuJoCo viewer로 보기 (책상 위 물체 → 닫기 → 책상 치움 → 유지).
+﻿"""파지 하나를 MuJoCo viewer로 보기 (책상 위 물체 → 닫기 → 책상 치움 → 유지).
 
     python view_grasp.py --layout sym --x0 --object apple                     # 그 물체 최고 파지 자동 선택
     python view_grasp.py --layout sym --design runs/exp1/sym/seed00/best.json --object mug
@@ -12,7 +12,7 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from coopt import evaluate as ev  # noqa: E402
 from coopt import geometry as geo  # noqa: E402

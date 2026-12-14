@@ -1,4 +1,4 @@
-"""(연결용 틀) Shap-E PCA 계수 → 패드 높이맵.
+﻿"""(연결용 틀) Shap-E PCA 계수 → 패드 높이맵.
 
 사용하려면 config_exp1.yaml:
     pad:

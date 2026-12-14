@@ -1,4 +1,4 @@
-"""실험 1만으로 본 sym vs nonsym 비교 (패드 없음). 2×2 전체 비교는 compare.py.
+﻿"""실험 1만으로 본 sym vs nonsym 비교 (패드 없음). 2×2 전체 비교는 compare.py.
 
     python compare_exp1.py
     python compare_exp1.py --min-objects 3 --alpha 0.05
@@ -20,7 +20,7 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import numpy as np  # noqa: E402
 

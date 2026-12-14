@@ -1,4 +1,4 @@
-"""CMA-ES 최적화: 실험 1 (기구학), 2 (패드, 실험 1 결과 고정), 3 (기구학 + 패드 동시). sym·nonsym 모두.
+﻿"""CMA-ES 최적화: 실험 1 (기구학), 2 (패드, 실험 1 결과 고정), 3 (기구학 + 패드 동시). sym·nonsym 모두.
 
     python run_opt.py --exp 1 --layout sym    --seeds 0 1 2 3 4
     python run_opt.py --exp 2 --layout sym    --seeds 0 1 2 3 4      # 실험 1 같은 seed의 best.json 필요
@@ -21,7 +21,7 @@ import platform
 import sys
 import time
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import numpy as np  # noqa: E402
 

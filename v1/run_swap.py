@@ -1,4 +1,4 @@
-"""Swap 분석: 실험 1·2·3의 기구학(K)과 패드(P)를 바꿔 끼워 시험 세트로 평가.
+﻿"""Swap 분석: 실험 1·2·3의 기구학(K)과 패드(P)를 바꿔 끼워 시험 세트로 평가.
 
     python run_swap.py --layout sym    --seeds 0 1 2 3 4
     python run_swap.py --layout nonsym --seeds 0 1 2 3 4
@@ -15,7 +15,7 @@ import os
 import sys
 import time
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import numpy as np  # noqa: E402
 

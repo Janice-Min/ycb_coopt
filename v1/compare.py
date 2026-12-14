@@ -1,4 +1,4 @@
-"""2×2 비교: 배치(sym, nonsym) × 방법(순차 1→2, 동시 3).
+﻿"""2×2 비교: 배치(sym, nonsym) × 방법(순차 1→2, 동시 3).
 
     python compare.py
     python compare.py --tag _quick
@@ -17,7 +17,7 @@ import logging
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import numpy as np  # noqa: E402
 

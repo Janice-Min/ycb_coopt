@@ -1,4 +1,4 @@
-"""설계 하나(또는 기준 설계)를 물체 전체로 평가 — Stage 0 기준선, 질량 비교, 시간 측정용.
+﻿"""설계 하나(또는 기준 설계)를 물체 전체로 평가 — Stage 0 기준선, 질량 비교, 시간 측정용.
 
     python evaluate_design.py --layout sym --x0                         # design0009 기구학 (기준선)
     python evaluate_design.py --layout nonsym --x0 --set test
@@ -16,7 +16,7 @@ import os
 import sys
 import time
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from coopt import evaluate as ev  # noqa: E402
 from coopt.config import config_hash, describe, flat_pad, load_config  # noqa: E402
