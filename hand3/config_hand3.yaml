@@ -1,0 +1,83 @@
+# 3손가락 차동 텐던 그리퍼 — YCB apple 파지 최적화 설정
+# 경로는 이 파일이 있는 폴더(hand3/) 기준. v1/v2 캐시는 읽기만 한다.
+
+template: "gripper_v2_init.xml"            # 초기 설계 (x0와 고정 부분을 여기서 읽음)
+objects_pkl: "../v1/objects_cache/objects.pkl"   # v1 prepare_objects.py 결과 — 물체 충돌 형상
+natural_pkl: "../v2/cache/natural.pkl"     # v2 prepare_v2.py 결과 — 자연 놓임 자세 (없으면 rest 면 2개로 대신)
+object_name: apple
+runs_dir: "runs"
+
+object:
+  mass: 0.3                        # 기준값 (시행마다 trials.mass_kg 범위에서 바뀜). YCB apple 실물은 0.068 kg
+  friction: [1.0, 0.005, 0.0001]   # 손-물체 마찰 기준값 (시행마다 trials.mu). 물체 geom priority가 높아 이 값이 그대로 쓰임
+  condim: 3
+
+sim:
+  timestep: null                   # null = 템플릿 값 (0.0005 s)
+  gravity: 9.81
+  table_friction: 0.5              # 책상-물체 (책상 geom priority가 가장 높음)
+  ramp: 0.3                        # 두 구동기 ctrl 0 -> 최대 (s)
+  settle: 0.5
+  hold_time: 1.0                   # 책상 치운 뒤 유지 (s)
+  slip_mm: 10.0                    # 유지 중 이보다 많이 움직이면 실패
+  rot_deg: 15.0
+  push_abort_mm: 40.0              # 닫는 동안 물체가 이만큼 밀리면 바로 실패 (계산 절약)
+  depth_step_mm: 4.0
+  depth_backoff_mm: 2.0
+  penetration_tol_mm: 0.5
+
+disturb:                           # 들어 올린 뒤 외란: 손 좌표 6방향 힘 램프 (방향마다 같은 상태에서 다시 시작)
+  enabled: true
+  F_max: 30.0                      # N
+  ramp_s: 0.3
+  slip_mm: 5.0                     # 이만큼 밀리거나
+  rot_deg: 10.0                    # 이만큼 돌면 그 순간의 힘을 견딘 힘으로 봄
+  aggregate: mean                  # mean | min (가장 약한 방향)
+
+candidates:                        # 자연 놓임 자세마다 (방향은 책상 기준, 손이 물체 쪽으로 가는 방향)
+  depth_offsets_mm: [0]            # 가장 깊은 곳 + 이 값만큼 얕게
+  xy_offsets_mm: [[0, 0]]          # 파지 기준점(물체 경계 상자 가운데)을 손 중심선에서 옮긴 양 (손 x, y)
+  approaches:
+    - {kind: top, wrist_deg: [0, 120, 240]}                                          # 위에서
+    - {kind: oblique, elev_deg: 45, azimuth_deg: [0, 90, 180, 270], wrist_deg: [0, 180]}   # 45도 비스듬히. wrist 0 = 엄지가 위쪽
+  # side(옆)는 기본에서 뺌: palm 반지름 75 mm > 사과 중심 높이 약 36 mm라 열린 손이 항상 책상을 뚫는다.
+  # 넣으려면: - {kind: side, azimuth_deg: [0, 90, 180, 270], wrist_deg: [90]}
+
+trials:                            # 파지 하나 = 섭동 시행 R회 (v2와 같은 섭동, 공통 난수)
+  R: {train: 3, test: 10}
+  early_stop: true                 # 처음 2회가 모두 0점이면 나머지 생략
+  pos_mm: 2.0                      # 손-물체 상대 위치 ± (3축)
+  rot_deg: 3.0                     # 상대 회전 ± (3축)
+  mu: [0.8, 1.2]
+  mass_kg: [0.2, 0.4]
+  seed: {train: 11, test: 33}
+
+score:
+  w_robust: 0.3                    # 성공 시행 점수 = (1 - w_robust) + w_robust x 외란 견딤 비율
+  w_shape: 0.1                     # 실패 시행 점수 = w_shape x 부분 점수 [0,1] (손가락-물체 거리, 버틴 시간)
+                                   #   — 성공이 하나도 없는 설계에서도 CMA-ES가 방향을 잡도록. 0이면 끔
+  k: 2                             # 자세마다 파지 점수 상위 k개 평균 (= 플래너가 고를 수 있는 좋은 파지)
+  w_cov: 0.25                      # + w_cov x 자세의 모든 후보 평균 (접근 방향에 대한 너그러움). 합은 (1 + w_cov)로 나눔
+  w_size: 0.0                      # - w_size x (손가락 길이 합 / 초기 설계 - 1). 0 = 크기 벌점 없음
+
+design_space:                      # [하한, 상한] (mm, deg). x0(초기 설계)는 템플릿에서 자동으로 읽음
+  pair_spacing_mm: [30.0, 90.0]
+  thumb_gap_mm: [40.0, 110.0]
+  pair_open_deg: [0.0, 50.0]
+  thumb_open_deg: [0.0, 50.0]
+  pair_toein_deg: [0.0, 50.0]
+  pair_splay_deg: [-20.0, 35.0]
+  thumb_yaw_deg: [-20.0, 20.0]
+  pair_L1_mm: [50.0, 130.0]
+  pair_L2_mm: [35.0, 90.0]
+  thumb_L1_mm: [50.0, 130.0]
+  thumb_L2_mm: [35.0, 90.0]
+  pair_d_mm: [20.0, 44.0]
+  thumb_d_mm: [20.0, 48.0]
+fixed: []                          # 고정할 변수 이름 (x0 값으로), 예: [thumb_yaw_deg, pair_splay_deg]
+
+budget: 600                        # 설계 평가 수 (초기 설계 평가 1회 포함)
+cmaes:
+  sigma0: 0.25                     # 정규화 [0,1] 공간
+  popsize: null                    # null = 4 + 3 ln(n)
+invalid_J: -0.5                    # 기하 제약 위반 설계 점수 (- 위반 크기 mm x 0.01 추가)

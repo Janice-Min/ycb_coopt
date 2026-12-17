@@ -1,0 +1,239 @@
+<mujoco model="Three finger differential gripper">
+  <compiler angle="degree" autolimits="true" />
+  <option timestep="0.0005" gravity="0 0 -9.81" integrator="implicitfast" solver="Newton" iterations="60" cone="elliptic" />
+  <statistic center="0 0 .081" extent="0.35" />
+  <visual>
+    <global azimuth="111" elevation="-8" offwidth="1440" offheight="1200" />
+    <headlight ambient=".48 .48 .48" diffuse=".55 .55 .55" specular=".22 .22 .22" />
+    <quality offsamples="4" numslices="48" numstacks="24" />
+    <map znear="0.02" zfar="8" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".105 .165 .22" rgb2=".025 .045 .082" width="512" height="3072" />
+  </asset>
+  <default>
+    <geom friction="1 .005 .0001" solref=".004 1" solimp=".95 .99 .001" condim="3" />
+  </default>
+  <worldbody>
+    <light pos="-.25 -.3 .52" dir=".5 .6 -1" diffuse=".48 .48 .48" specular=".2 .2 .2" />
+    <camera name="overview" pos=".185 -.503 .16" xyaxes=".503 .185 0 -.026 .07 .535" fovy="35" />
+    <body name="palm">
+      <geom name="base" type="cylinder" pos="0 0 0.006" size="0.075 0.006" rgba=".12 .19 .28 1" />
+      <geom type="cylinder" pos="0 0 0.011" size="0.074 0.0012" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" />
+      <body name="pair_L_mount" pos="-0.032 0.03 0.045" xyaxes="0.8584519253 -0.2731278268 0.4341215062 0.4067366431 0.8781562559 -0.2518072544">
+        <geom name="pair_L_base_eye" type="box" pos="0.0198 0 -0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+        <site name="pair_L_base" pos="0.021 0 -0.02" size="0.00035" rgba="0 0 0 0" />
+        <body name="pair_L_prox" pos="0 0 0" gravcomp="1">
+          <joint name="pair_L_prox_pin" type="hinge" axis="0 1 0" range="0 62" limited="true" stiffness="0.38" damping="0.026" armature="5e-05" solreflimit=".004 1" />
+          <geom type="cylinder" pos="0 -0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 -0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom name="pair_L_prox_link" type="capsule" fromto="0 0 0 0 0 0.1" size="0.018" mass="0.046" rgba="0 0 0 0" />
+          <geom type="cylinder" pos="0 0 0.05" size="0.018 0.05" rgba=".15 .47 .68 1" contype="0" conaffinity="0" mass="0" />
+          <geom type="sphere" pos="0 0 0" size="0.0181" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+          <geom name="pair_L_prox_cable_span" type="capsule" fromto="0.021 0 0.02 0.021 0 0.08" size="0.0009" mass="0" rgba="0 0 0 0" />
+          <geom name="pair_L_prox_in_eye" type="box" pos="0.0198 0 0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+          <site name="pair_L_prox_in" pos="0.021 0 0.02" size="0.00035" rgba="0 0 0 0" />
+          <geom name="pair_L_prox_out_eye" type="box" pos="0.0198 0 0.08" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+          <site name="pair_L_prox_out" pos="0.021 0 0.08" size="0.00035" rgba="0 0 0 0" />
+          <body name="pair_L_dist" pos="0 0 0.1" gravcomp="1">
+            <joint name="pair_L_dist_pin" type="hinge" axis="0 1 0" range="0 62" limited="true" stiffness="0.19" damping="0.012" armature="5e-05" solreflimit=".004 1" />
+            <geom type="cylinder" pos="0 -0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 -0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom name="pair_L_dist_link" type="capsule" fromto="0 0 0 0 0 0.05" size="0.018" mass="0.046" rgba="0 0 0 0" />
+            <geom type="cylinder" pos="0 0 0.025" size="0.018 0.025" rgba=".65 .82 .92 1" contype="0" conaffinity="0" mass="0" />
+            <geom type="sphere" pos="0 0 0" size="0.0181" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+            <geom type="sphere" pos="0 0 0.05" size="0.018" rgba=".65 .82 .92 1" contype="0" conaffinity="0" mass="0" />
+            <geom name="pair_L_dist_cable_span" type="capsule" fromto="0.021 0 0.02 0.021 0 0.04" size="0.0009" mass="0" rgba="0 0 0 0" />
+            <geom name="pair_L_dist_in_eye" type="box" pos="0.0198 0 0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+            <site name="pair_L_dist_in" pos="0.021 0 0.02" size="0.00035" rgba="0 0 0 0" />
+            <geom name="pair_L_dist_out_eye" type="box" pos="0.0198 0 0.04" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+            <site name="pair_L_dist_out" pos="0.021 0 0.04" size="0.00035" rgba="0 0 0 0" />
+            <site name="pair_L_tip" pos="0 0 0.05" size="0.00035" rgba="0 0 0 0" />
+          </body>
+        </body>
+      </body>
+      <geom type="cylinder" pos="-0.032 0.03 0.0285" size="0.018 0.0165" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+      <site name="pair_L_port" pos="-0.007723490602 0.01640956471 0" size="0.00035" rgba="0 0 0 0" />
+      <body name="pair_R_mount" pos="-0.032 -0.03 0.045" xyaxes="0.8584519253 0.2731278268 0.4341215062 -0.4067366431 0.8781562559 0.2518072544">
+        <geom name="pair_R_base_eye" type="box" pos="0.0198 0 -0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+        <site name="pair_R_base" pos="0.021 0 -0.02" size="0.00035" rgba="0 0 0 0" />
+        <body name="pair_R_prox" pos="0 0 0" gravcomp="1">
+          <joint name="pair_R_prox_pin" type="hinge" axis="0 1 0" range="0 62" limited="true" stiffness="0.38" damping="0.026" armature="5e-05" solreflimit=".004 1" />
+          <geom type="cylinder" pos="0 -0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 -0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom name="pair_R_prox_link" type="capsule" fromto="0 0 0 0 0 0.1" size="0.018" mass="0.046" rgba="0 0 0 0" />
+          <geom type="cylinder" pos="0 0 0.05" size="0.018 0.05" rgba=".15 .47 .68 1" contype="0" conaffinity="0" mass="0" />
+          <geom type="sphere" pos="0 0 0" size="0.0181" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+          <geom name="pair_R_prox_cable_span" type="capsule" fromto="0.021 0 0.02 0.021 0 0.08" size="0.0009" mass="0" rgba="0 0 0 0" />
+          <geom name="pair_R_prox_in_eye" type="box" pos="0.0198 0 0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+          <site name="pair_R_prox_in" pos="0.021 0 0.02" size="0.00035" rgba="0 0 0 0" />
+          <geom name="pair_R_prox_out_eye" type="box" pos="0.0198 0 0.08" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+          <site name="pair_R_prox_out" pos="0.021 0 0.08" size="0.00035" rgba="0 0 0 0" />
+          <body name="pair_R_dist" pos="0 0 0.1" gravcomp="1">
+            <joint name="pair_R_dist_pin" type="hinge" axis="0 1 0" range="0 62" limited="true" stiffness="0.19" damping="0.012" armature="5e-05" solreflimit=".004 1" />
+            <geom type="cylinder" pos="0 -0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 -0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 0.018 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 0.0194 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom name="pair_R_dist_link" type="capsule" fromto="0 0 0 0 0 0.05" size="0.018" mass="0.046" rgba="0 0 0 0" />
+            <geom type="cylinder" pos="0 0 0.025" size="0.018 0.025" rgba=".65 .82 .92 1" contype="0" conaffinity="0" mass="0" />
+            <geom type="sphere" pos="0 0 0" size="0.0181" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+            <geom type="sphere" pos="0 0 0.05" size="0.018" rgba=".65 .82 .92 1" contype="0" conaffinity="0" mass="0" />
+            <geom name="pair_R_dist_cable_span" type="capsule" fromto="0.021 0 0.02 0.021 0 0.04" size="0.0009" mass="0" rgba="0 0 0 0" />
+            <geom name="pair_R_dist_in_eye" type="box" pos="0.0198 0 0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+            <site name="pair_R_dist_in" pos="0.021 0 0.02" size="0.00035" rgba="0 0 0 0" />
+            <geom name="pair_R_dist_out_eye" type="box" pos="0.0198 0 0.04" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+            <site name="pair_R_dist_out" pos="0.021 0 0.04" size="0.00035" rgba="0 0 0 0" />
+            <site name="pair_R_tip" pos="0 0 0.05" size="0.00035" rgba="0 0 0 0" />
+          </body>
+        </body>
+      </body>
+      <geom type="cylinder" pos="-0.032 -0.03 0.0285" size="0.018 0.0165" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+      <site name="pair_R_port" pos="-0.007723490602 -0.01640956471 0" size="0.00035" rgba="0 0 0 0" />
+      <body name="thumb_mount" pos="0.04 0 0.045" xyaxes="-0.9396926208 0 0.3420201433 0 -1 0">
+        <geom name="thumb_base_eye" type="box" pos="0.0228 0 -0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+        <site name="thumb_base" pos="0.024 0 -0.02" size="0.00035" rgba="0 0 0 0" />
+        <body name="thumb_prox" pos="0 0 0" gravcomp="1">
+          <joint name="thumb_prox_pin" type="hinge" axis="0 1 0" range="0 62" limited="true" stiffness="0.4408" damping="0.026" armature="5e-05" solreflimit=".004 1" />
+          <geom type="cylinder" pos="0 -0.021 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 -0.0224 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 0.021 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom type="cylinder" pos="0 0.0224 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+          <geom name="thumb_prox_link" type="capsule" fromto="0 0 0 0 0 0.1" size="0.021" mass="0.055" rgba="0 0 0 0" />
+          <geom type="cylinder" pos="0 0 0.05" size="0.021 0.05" rgba=".92 .57 .19 1" contype="0" conaffinity="0" mass="0" />
+          <geom type="sphere" pos="0 0 0" size="0.0211" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+          <geom name="thumb_prox_cable_span" type="capsule" fromto="0.024 0 0.02 0.024 0 0.08" size="0.0009" mass="0" rgba="0 0 0 0" />
+          <geom name="thumb_prox_in_eye" type="box" pos="0.0228 0 0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+          <site name="thumb_prox_in" pos="0.024 0 0.02" size="0.00035" rgba="0 0 0 0" />
+          <geom name="thumb_prox_out_eye" type="box" pos="0.0228 0 0.08" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+          <site name="thumb_prox_out" pos="0.024 0 0.08" size="0.00035" rgba="0 0 0 0" />
+          <body name="thumb_dist" pos="0 0 0.1" gravcomp="1">
+            <joint name="thumb_dist_pin" type="hinge" axis="0 1 0" range="0 62" limited="true" stiffness="0.2204" damping="0.012" armature="5e-05" solreflimit=".004 1" />
+            <geom type="cylinder" pos="0 -0.021 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 -0.0224 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 0.021 0" size="0.005 0.00135" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom type="cylinder" pos="0 0.0224 0" size="0.003 0.0004" rgba=".53 .62 .71 1" contype="0" conaffinity="0" mass="0" xyaxes="1 0 0 0 0 1" />
+            <geom name="thumb_dist_link" type="capsule" fromto="0 0 0 0 0 0.05" size="0.021" mass="0.055" rgba="0 0 0 0" />
+            <geom type="cylinder" pos="0 0 0.025" size="0.021 0.025" rgba=".94 .89 .73 1" contype="0" conaffinity="0" mass="0" />
+            <geom type="sphere" pos="0 0 0" size="0.0211" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+            <geom type="sphere" pos="0 0 0.05" size="0.021" rgba=".94 .89 .73 1" contype="0" conaffinity="0" mass="0" />
+            <geom name="thumb_dist_cable_span" type="capsule" fromto="0.024 0 0.02 0.024 0 0.04" size="0.0009" mass="0" rgba="0 0 0 0" />
+            <geom name="thumb_dist_in_eye" type="box" pos="0.0228 0 0.02" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+            <site name="thumb_dist_in" pos="0.024 0 0.02" size="0.00035" rgba="0 0 0 0" />
+            <geom name="thumb_dist_out_eye" type="box" pos="0.0228 0 0.04" size="0.0034 0.0028 0.0017" mass="0" rgba=".12 .19 .28 1" />
+            <site name="thumb_dist_out" pos="0.024 0 0.04" size="0.00035" rgba="0 0 0 0" />
+            <site name="thumb_tip" pos="0 0 0.05" size="0.00035" rgba="0 0 0 0" />
+          </body>
+        </body>
+      </body>
+      <geom type="cylinder" pos="0.04 0 0.0285" size="0.021 0.0165" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" />
+      <site name="thumb_port" pos="0.01060697423 0 0" size="0.00035" rgba="0 0 0 0" />
+    </body>
+    <body name="moving_pulley" pos="-0.007723490602 0 -0.027" gravcomp="1">
+      <joint name="pair_travel" type="slide" axis="0 0 -1" range="0 .034" damping="1" armature="0.012" solreflimit=".004 1" />
+      <geom type="cylinder" xyaxes="0 1 0 0 0 1" size="0.01548956471 0.0028" mass="0.035" rgba=".53 .62 .71 1" contype="0" conaffinity="0" />
+      <geom type="cylinder" pos="-0.0035 0 0" size="0.01790956471 0.0007" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="0 1 0 0 0 1" />
+      <geom type="cylinder" pos="0.0035 0 0" size="0.01790956471 0.0007" rgba=".12 .19 .28 1" contype="0" conaffinity="0" mass="0" xyaxes="0 1 0 0 0 1" />
+      <geom type="cylinder" pos="0 0 0" size="0.004 0.006" rgba=".92 .57 .19 1" contype="0" conaffinity="0" mass="0" xyaxes="0 1 0 0 0 1" />
+      <site name="wrap_00" pos="0 0.01640956471 0" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_01" pos="0 0.01626917861 -0.002141877997" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_02" pos="0 0.01585042235 -0.004247107868" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_03" pos="0 0.01516046097 -0.006279668546" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_04" pos="0 0.0142110999 -0.008204782354" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_05" pos="0 0.01301858297 -0.009989510061" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_06" pos="0 0.01160331448 -0.01160331448" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_07" pos="0 0.009989510061 -0.01301858297" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_08" pos="0 0.008204782354 -0.0142110999" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_09" pos="0 0.006279668546 -0.01516046097" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_10" pos="0 0.004247107868 -0.01585042235" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_11" pos="0 0.002141877997 -0.01626917861" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_12" pos="0 1.004796045e-18 -0.01640956471" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_13" pos="0 -0.002141877997 -0.01626917861" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_14" pos="0 -0.004247107868 -0.01585042235" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_15" pos="0 -0.006279668546 -0.01516046097" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_16" pos="0 -0.008204782354 -0.0142110999" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_17" pos="0 -0.009989510061 -0.01301858297" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_18" pos="0 -0.01160331448 -0.01160331448" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_19" pos="0 -0.01301858297 -0.009989510061" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_20" pos="0 -0.0142110999 -0.008204782354" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_21" pos="0 -0.01516046097 -0.006279668546" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_22" pos="0 -0.01585042235 -0.004247107868" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_23" pos="0 -0.01626917861 -0.002141877997" size="0.00035" rgba="0 0 0 0" />
+      <site name="wrap_24" pos="0 -0.01640956471 -3.552713679e-18" size="0.00035" rgba="0 0 0 0" />
+    </body>
+    <body name="thumb_carriage" pos="0.01060697423 0 -0.027" gravcomp="1">
+      <joint name="thumb_travel" type="slide" axis="0 0 -1" range="0 .034" damping="1" armature="0.012" solreflimit=".004 1" />
+      <geom type="cylinder" size="0.006 0.006" mass="0.022" rgba=".92 .57 .19 1" contype="0" conaffinity="0" />
+      <site name="thumb_pull" pos="0 0 0" size="0.00035" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <tendon>
+    <spatial name="pair_cable" width="0.0009" rgba=".98 .22 .09 1" stiffness="8500" damping="0" springlength="0 0.499150632596">
+      <site site="pair_L_dist_out" />
+      <site site="pair_L_dist_in" />
+      <site site="pair_L_prox_out" />
+      <site site="pair_L_prox_in" />
+      <site site="pair_L_base" />
+      <site site="pair_L_port" />
+      <site site="wrap_00" />
+      <site site="wrap_01" />
+      <site site="wrap_02" />
+      <site site="wrap_03" />
+      <site site="wrap_04" />
+      <site site="wrap_05" />
+      <site site="wrap_06" />
+      <site site="wrap_07" />
+      <site site="wrap_08" />
+      <site site="wrap_09" />
+      <site site="wrap_10" />
+      <site site="wrap_11" />
+      <site site="wrap_12" />
+      <site site="wrap_13" />
+      <site site="wrap_14" />
+      <site site="wrap_15" />
+      <site site="wrap_16" />
+      <site site="wrap_17" />
+      <site site="wrap_18" />
+      <site site="wrap_19" />
+      <site site="wrap_20" />
+      <site site="wrap_21" />
+      <site site="wrap_22" />
+      <site site="wrap_23" />
+      <site site="wrap_24" />
+      <site site="pair_R_port" />
+      <site site="pair_R_base" />
+      <site site="pair_R_prox_in" />
+      <site site="pair_R_prox_out" />
+      <site site="pair_R_dist_in" />
+      <site site="pair_R_dist_out" />
+    </spatial>
+    <spatial name="thumb_cable" width="0.0009" rgba=".03 .75 .52 1" stiffness="8500" damping="0" springlength="0 0.221414631023">
+      <site site="thumb_pull" />
+      <site site="thumb_port" />
+      <site site="thumb_base" />
+      <site site="thumb_prox_in" />
+      <site site="thumb_prox_out" />
+      <site site="thumb_dist_in" />
+      <site site="thumb_dist_out" />
+    </spatial>
+  </tendon>
+  <actuator>
+    <position name="pair_pull_mm" joint="pair_travel" gear="1000" kp="0.005" kv="2.6e-05" ctrlrange="0 32" forcerange="-.075 .075" />
+    <position name="thumb_pull_mm" joint="thumb_travel" gear="1000" kp="0.005" kv="2.6e-05" ctrlrange="0 32" forcerange="-.075 .075" />
+  </actuator>
+  <sensor>
+    <tendonpos name="pair_length" tendon="pair_cable" />
+    <jointpos name="pair_stroke" joint="pair_travel" />
+    <tendonpos name="thumb_length" tendon="thumb_cable" />
+    <jointpos name="thumb_stroke" joint="thumb_travel" />
+  </sensor>
+  <keyframe>
+    <key name="open" ctrl="0 0" />
+  </keyframe>
+</mujoco>

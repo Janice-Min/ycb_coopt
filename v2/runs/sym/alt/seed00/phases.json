@@ -1,0 +1,62 @@
+[
+ {
+  "phase": "K1",
+  "which": "K",
+  "budget": 202,
+  "start_J": null,
+  "restarts": [
+   {
+    "restart": 0,
+    "popsize": 8,
+    "at_eval": 0
+   }
+  ],
+  "end_J": 0.0981942435897436,
+  "used": 202
+ },
+ {
+  "phase": "P1",
+  "which": "P",
+  "budget": 398,
+  "start_J": 0.0981942435897436,
+  "restarts": [
+   {
+    "restart": 0,
+    "popsize": 10,
+    "at_eval": 202
+   }
+  ],
+  "end_J": 0.16167499999999999,
+  "used": 398
+ },
+ {
+  "phase": "K2",
+  "which": "K",
+  "budget": 202,
+  "start_J": 0.16167499999999999,
+  "restarts": [
+   {
+    "restart": 0,
+    "popsize": 8,
+    "at_eval": 600
+   }
+  ],
+  "end_J": 0.17892141025641026,
+  "used": 202
+ },
+ {
+  "phase": "P2",
+  "which": "P",
+  "budget": 398,
+  "start_J": 0.17892141025641026,
+  "restarts": [
+   {
+    "restart": 0,
+    "popsize": 10,
+    "at_eval": 802
+   }
+  ],
+  "end_J": 0.18351466666666666,
+  "used": 398
+ }
+]

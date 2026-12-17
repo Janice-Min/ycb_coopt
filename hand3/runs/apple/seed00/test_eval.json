@@ -1,0 +1,6977 @@
+{
+ "R": 10,
+ "seed": 33,
+ "init": {
+  "design": {
+   "pair_spacing_mm": 60.0,
+   "thumb_gap_mm": 72.00000000000001,
+   "pair_open_deg": 26.652344241698398,
+   "thumb_open_deg": 19.999999998341842,
+   "pair_toein_deg": 24.852211194165452,
+   "pair_splay_deg": 14.584481996423026,
+   "thumb_yaw_deg": 0.0,
+   "pair_L1_mm": 100.0,
+   "pair_L2_mm": 50.0,
+   "thumb_L1_mm": 100.0,
+   "thumb_L2_mm": 50.0,
+   "pair_d_mm": 36.0,
+   "thumb_d_mm": 42.0
+  },
+  "J": 0.03629,
+  "J_grasp": 0.03629,
+  "size": 1.0,
+  "per_pose": [
+   {
+    "pose": 0,
+    "pi": 0.5686,
+    "topk": 0.04,
+    "cov": 0.0179
+   },
+   {
+    "pose": 1,
+    "pi": 0.4314,
+    "topk": 0.0418,
+    "cov": 0.019
+   }
+  ],
+  "n_sim": 44,
+  "n_feasible": 22,
+  "n_cand": 22,
+  "valid": true,
+  "reason": "",
+  "rows": [
+   {
+    "label": "P0_oblique_az0_w0",
+    "pose": 0,
+    "s": 0.0141,
+    "feasible": true,
+    "depth_mm": 235.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0145,
+      "mu": 0.855,
+      "mass": 0.203,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 25.0,
+       "pair_R": 21.7,
+       "thumb": 3.9
+      },
+      "hold_disp_mm": 30.0,
+      "hold_rot_deg": 0.19,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1451
+     },
+     {
+      "i": 1,
+      "q": 0.0137,
+      "mu": 0.925,
+      "mass": 0.229,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 26.1,
+       "pair_R": 22.9,
+       "thumb": 4.4
+      },
+      "hold_disp_mm": 30.38,
+      "hold_rot_deg": 0.08,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1368
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az0_w180",
+    "pose": 0,
+    "s": 0.00446,
+    "feasible": true,
+    "depth_mm": 255.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.004,
+      "mu": 0.937,
+      "mass": 0.338,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 33.0,
+       "pair_R": 37.9,
+       "thumb": 17.1
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0402
+     },
+     {
+      "i": 1,
+      "q": 0.0049,
+      "mu": 0.874,
+      "mass": 0.261,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 31.5,
+       "pair_R": 35.4,
+       "thumb": 15.1
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0489
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az180_w0",
+    "pose": 0,
+    "s": 0.01813,
+    "feasible": true,
+    "depth_mm": 235.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0221,
+      "mu": 1.067,
+      "mass": 0.336,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 5.9,
+      "stroke_mm": [
+       29.7,
+       30.5
+      ],
+      "dist_mm": {
+       "pair_L": 17.3,
+       "pair_R": 19.1,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.12,
+      "hold_rot_deg": 0.27,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.2207
+     },
+     {
+      "i": 1,
+      "q": 0.0142,
+      "mu": 0.825,
+      "mass": 0.239,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 22.9,
+       "pair_R": 26.6,
+       "thumb": 3.9
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1419
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az180_w180",
+    "pose": 0,
+    "s": 0.00397,
+    "feasible": true,
+    "depth_mm": 255.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0046,
+      "mu": 0.901,
+      "mass": 0.312,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 36.6,
+       "pair_R": 33.0,
+       "thumb": 15.6
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0456
+     },
+     {
+      "i": 1,
+      "q": 0.0034,
+      "mu": 0.866,
+      "mass": 0.223,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 39.8,
+       "pair_R": 34.8,
+       "thumb": 18.8
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0337
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az270_w0",
+    "pose": 0,
+    "s": 0.0213,
+    "feasible": true,
+    "depth_mm": 235.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0208,
+      "mu": 0.967,
+      "mass": 0.386,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 0.6,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 19.6,
+       "pair_R": 22.4,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.52,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.208
+     },
+     {
+      "i": 1,
+      "q": 0.0218,
+      "mu": 1.035,
+      "mass": 0.321,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 0.6,
+      "stroke_mm": [
+       29.7,
+       30.5
+      ],
+      "dist_mm": {
+       "pair_L": 17.4,
+       "pair_R": 20.1,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.09,
+      "hold_rot_deg": 0.15,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.2181
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az270_w180",
+    "pose": 0,
+    "s": 0.00364,
+    "feasible": true,
+    "depth_mm": 255.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0029,
+      "mu": 1.025,
+      "mass": 0.269,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 37.8,
+       "pair_R": 39.1,
+       "thumb": 20.3
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.07,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0291
+     },
+     {
+      "i": 1,
+      "q": 0.0044,
+      "mu": 1.186,
+      "mass": 0.22,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 35.7,
+       "pair_R": 34.3,
+       "thumb": 16.1
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0436
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az90_w0",
+    "pose": 0,
+    "s": 0.01757,
+    "feasible": true,
+    "depth_mm": 235.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0159,
+      "mu": 0.924,
+      "mass": 0.364,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 27.4,
+       "pair_R": 26.7,
+       "thumb": 2.0
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.159
+     },
+     {
+      "i": 1,
+      "q": 0.0192,
+      "mu": 0.936,
+      "mass": 0.286,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 0.6,
+      "stroke_mm": [
+       29.7,
+       31.0
+      ],
+      "dist_mm": {
+       "pair_L": 25.3,
+       "pair_R": 25.9,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.07,
+      "hold_rot_deg": 0.21,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1924
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az90_w180",
+    "pose": 0,
+    "s": 0.004,
+    "feasible": true,
+    "depth_mm": 255.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0039,
+      "mu": 1.068,
+      "mass": 0.205,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 37.7,
+       "pair_R": 40.7,
+       "thumb": 16.3
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0392
+     },
+     {
+      "i": 1,
+      "q": 0.0041,
+      "mu": 1.024,
+      "mass": 0.256,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 38.1,
+       "pair_R": 39.3,
+       "thumb": 15.9
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0409
+     }
+    ]
+   },
+   {
+    "label": "P0_top_w0",
+    "pose": 0,
+    "s": 0.03017,
+    "feasible": true,
+    "depth_mm": 174.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0218,
+      "mu": 0.965,
+      "mass": 0.258,
+      "success": 0,
+      "robust": 0.0,
+      "reason": "pushed",
+      "touched": [],
+      "shape": 0.2176
+     },
+     {
+      "i": 1,
+      "q": 0.0386,
+      "mu": 1.083,
+      "mass": 0.38,
+      "touched": [
+       "pair_L2",
+       "pair_R2"
+      ],
+      "push_mm": 1.0,
+      "stroke_mm": [
+       29.4,
+       15.8
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.0,
+       "thumb": 14.8
+      },
+      "hold_disp_mm": 30.12,
+      "hold_rot_deg": 17.74,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.029,
+      "reason": "slip",
+      "shape": 0.3857
+     }
+    ]
+   },
+   {
+    "label": "P0_top_w120",
+    "pose": 0,
+    "s": 0.03712,
+    "feasible": true,
+    "depth_mm": 174.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0392,
+      "mu": 1.115,
+      "mass": 0.215,
+      "touched": [
+       "pair_L2",
+       "pair_R2"
+      ],
+      "push_mm": 3.4,
+      "stroke_mm": [
+       28.8,
+       15.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.0,
+       "thumb": 12.0
+      },
+      "hold_disp_mm": 30.37,
+      "hold_rot_deg": 29.1,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.018,
+      "reason": "slip",
+      "shape": 0.3923
+     },
+     {
+      "i": 1,
+      "q": 0.035,
+      "mu": 1.105,
+      "mass": 0.208,
+      "success": 0,
+      "robust": 0.0,
+      "reason": "pushed",
+      "touched": [],
+      "shape": 0.3501
+     }
+    ]
+   },
+   {
+    "label": "P0_top_w240",
+    "pose": 0,
+    "s": 0.04288,
+    "feasible": true,
+    "depth_mm": 174.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0433,
+      "mu": 0.879,
+      "mass": 0.302,
+      "touched": [
+       "pair_L2",
+       "thumb2"
+      ],
+      "push_mm": 31.1,
+      "stroke_mm": [
+       29.2,
+       30.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": 8.2,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.22,
+      "hold_rot_deg": 47.57,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.053,
+      "reason": "slip",
+      "shape": 0.4331
+     },
+     {
+      "i": 1,
+      "q": 0.0424,
+      "mu": 1.058,
+      "mass": 0.202,
+      "success": 0,
+      "robust": 0.0,
+      "reason": "pushed",
+      "touched": [],
+      "shape": 0.4244
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az0_w0",
+    "pose": 1,
+    "s": 0.02099,
+    "feasible": true,
+    "depth_mm": 234.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0204,
+      "mu": 0.839,
+      "mass": 0.383,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.5
+      ],
+      "dist_mm": {
+       "pair_L": 22.0,
+       "pair_R": 21.6,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.12,
+      "hold_rot_deg": 0.29,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.2044
+     },
+     {
+      "i": 1,
+      "q": 0.0215,
+      "mu": 1.001,
+      "mass": 0.238,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 3.8,
+      "stroke_mm": [
+       29.7,
+       30.5
+      ],
+      "dist_mm": {
+       "pair_L": 19.4,
+       "pair_R": 19.0,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.22,
+      "hold_rot_deg": 5.96,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.2155
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az0_w180",
+    "pose": 1,
+    "s": 0.00397,
+    "feasible": true,
+    "depth_mm": 254.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0034,
+      "mu": 0.895,
+      "mass": 0.359,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 40.3,
+       "pair_R": 37.6,
+       "thumb": 18.2
+      },
+      "hold_disp_mm": 30.04,
+      "hold_rot_deg": 0.08,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0339
+     },
+     {
+      "i": 1,
+      "q": 0.0045,
+      "mu": 1.108,
+      "mass": 0.201,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 37.9,
+       "pair_R": 35.2,
+       "thumb": 15.1
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0454
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az180_w0",
+    "pose": 1,
+    "s": 0.01669,
+    "feasible": true,
+    "depth_mm": 234.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0215,
+      "mu": 1.181,
+      "mass": 0.324,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 1.9,
+      "stroke_mm": [
+       29.7,
+       30.5
+      ],
+      "dist_mm": {
+       "pair_L": 20.5,
+       "pair_R": 18.3,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.08,
+      "hold_rot_deg": 0.13,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.2147
+     },
+     {
+      "i": 1,
+      "q": 0.0119,
+      "mu": 1.081,
+      "mass": 0.312,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 27.5,
+       "pair_R": 23.6,
+       "thumb": 5.9
+      },
+      "hold_disp_mm": 30.04,
+      "hold_rot_deg": 0.1,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1191
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az180_w180",
+    "pose": 1,
+    "s": 0.00293,
+    "feasible": true,
+    "depth_mm": 254.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0028,
+      "mu": 1.157,
+      "mass": 0.214,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 38.5,
+       "pair_R": 38.8,
+       "thumb": 20.9
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0276
+     },
+     {
+      "i": 1,
+      "q": 0.0031,
+      "mu": 0.955,
+      "mass": 0.336,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 36.6,
+       "pair_R": 38.7,
+       "thumb": 19.7
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.031
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az270_w0",
+    "pose": 1,
+    "s": 0.01071,
+    "feasible": true,
+    "depth_mm": 234.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0133,
+      "mu": 0.818,
+      "mass": 0.379,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 27.4,
+       "pair_R": 27.8,
+       "thumb": 4.0
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.1,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1332
+     },
+     {
+      "i": 1,
+      "q": 0.0081,
+      "mu": 1.181,
+      "mass": 0.283,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 30.5,
+       "pair_R": 31.7,
+       "thumb": 9.2
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.081
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az270_w180",
+    "pose": 1,
+    "s": 0.00316,
+    "feasible": true,
+    "depth_mm": 254.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0037,
+      "mu": 0.853,
+      "mass": 0.3,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 38.1,
+       "pair_R": 39.2,
+       "thumb": 17.1
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.2,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0372
+     },
+     {
+      "i": 1,
+      "q": 0.0026,
+      "mu": 0.897,
+      "mass": 0.225,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 39.9,
+       "pair_R": 42.0,
+       "thumb": 21.0
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.026
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az90_w0",
+    "pose": 1,
+    "s": 0.02314,
+    "feasible": true,
+    "depth_mm": 234.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0192,
+      "mu": 1.044,
+      "mass": 0.239,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 25.8,
+       "pair_R": 26.0,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.1,
+      "hold_rot_deg": 0.22,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1916
+     },
+     {
+      "i": 1,
+      "q": 0.0271,
+      "mu": 1.152,
+      "mass": 0.372,
+      "touched": [
+       "thumb2"
+      ],
+      "push_mm": 15.4,
+      "stroke_mm": [
+       29.7,
+       30.6
+      ],
+      "dist_mm": {
+       "pair_L": 14.8,
+       "pair_R": 9.2,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.02,
+      "hold_rot_deg": 15.67,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.2711
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az90_w180",
+    "pose": 1,
+    "s": 0.00643,
+    "feasible": true,
+    "depth_mm": 254.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0074,
+      "mu": 1.035,
+      "mass": 0.372,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 33.9,
+       "pair_R": 34.6,
+       "thumb": 9.7
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0737
+     },
+     {
+      "i": 1,
+      "q": 0.0055,
+      "mu": 1.014,
+      "mass": 0.383,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.7,
+       30.9
+      ],
+      "dist_mm": {
+       "pair_L": 37.3,
+       "pair_R": 36.4,
+       "thumb": 12.8
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.0548
+     }
+    ]
+   },
+   {
+    "label": "P1_top_w0",
+    "pose": 1,
+    "s": 0.03717,
+    "feasible": true,
+    "depth_mm": 173.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0372,
+      "mu": 0.812,
+      "mass": 0.389,
+      "touched": [
+       "pair_L2",
+       "pair_R2"
+      ],
+      "push_mm": 3.4,
+      "stroke_mm": [
+       28.3,
+       15.6
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.0,
+       "thumb": 19.4
+      },
+      "hold_disp_mm": 30.21,
+      "hold_rot_deg": 27.79,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.03,
+      "reason": "slip",
+      "shape": 0.3725
+     },
+     {
+      "i": 1,
+      "q": 0.0371,
+      "mu": 1.129,
+      "mass": 0.26,
+      "touched": [
+       "pair_L2",
+       "pair_R2"
+      ],
+      "push_mm": 2.3,
+      "stroke_mm": [
+       28.7,
+       13.6
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.0,
+       "thumb": 18.9
+      },
+      "hold_disp_mm": 30.14,
+      "hold_rot_deg": 35.13,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.024,
+      "reason": "slip",
+      "shape": 0.3708
+     }
+    ]
+   },
+   {
+    "label": "P1_top_w120",
+    "pose": 1,
+    "s": 0.03832,
+    "feasible": true,
+    "depth_mm": 173.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0333,
+      "mu": 0.856,
+      "mass": 0.388,
+      "success": 0,
+      "robust": 0.0,
+      "reason": "pushed",
+      "touched": [],
+      "shape": 0.3331
+     },
+     {
+      "i": 1,
+      "q": 0.0433,
+      "mu": 1.047,
+      "mass": 0.258,
+      "success": 0,
+      "robust": 0.0,
+      "reason": "pushed",
+      "touched": [],
+      "shape": 0.4334
+     }
+    ]
+   },
+   {
+    "label": "P1_top_w240",
+    "pose": 1,
+    "s": 0.04521,
+    "feasible": true,
+    "depth_mm": 173.2,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0529,
+      "mu": 0.964,
+      "mass": 0.348,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 27.9,
+      "stroke_mm": [
+       28.8,
+       30.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.0,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 30.16,
+      "hold_rot_deg": 37.0,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.057,
+      "reason": "slip",
+      "shape": 0.5285
+     },
+     {
+      "i": 1,
+      "q": 0.0376,
+      "mu": 1.13,
+      "mass": 0.259,
+      "touched": [
+       "pair_L2",
+       "pair_R2"
+      ],
+      "push_mm": 2.9,
+      "stroke_mm": [
+       28.5,
+       16.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.0,
+       "thumb": 17.3
+      },
+      "hold_disp_mm": 30.32,
+      "hold_rot_deg": 32.93,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.025,
+      "reason": "slip",
+      "shape": 0.3757
+     }
+    ]
+   }
+  ]
+ },
+ "best": {
+  "design": {
+   "pair_spacing_mm": 76.8153295794228,
+   "thumb_gap_mm": 59.50957685039944,
+   "pair_open_deg": 1.6139006825050495,
+   "thumb_open_deg": 31.777709033449884,
+   "pair_toein_deg": 37.741719872643515,
+   "pair_splay_deg": 19.70380292762468,
+   "thumb_yaw_deg": -12.710976638734591,
+   "pair_L1_mm": 50.00221153342268,
+   "pair_L2_mm": 39.40929425967334,
+   "thumb_L1_mm": 62.487527703314605,
+   "thumb_L2_mm": 36.658537919817256,
+   "pair_d_mm": 34.14600303568403,
+   "thumb_d_mm": 23.448251444750007
+  },
+  "J": 0.92708,
+  "J_grasp": 0.92708,
+  "size": 0.6177,
+  "per_pose": [
+   {
+    "pose": 0,
+    "pi": 0.5686,
+    "topk": 0.9995,
+    "cov": 0.6405
+   },
+   {
+    "pose": 1,
+    "pi": 0.4314,
+    "topk": 1.0,
+    "cov": 0.6314
+   }
+  ],
+  "n_sim": 156,
+  "n_feasible": 22,
+  "n_cand": 22,
+  "valid": true,
+  "reason": "",
+  "rows": [
+   {
+    "label": "P0_oblique_az0_w0",
+    "pose": 0,
+    "s": 0.99339,
+    "feasible": true,
+    "depth_mm": 118.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 0.855,
+      "mass": 0.203,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.6,
+      "stroke_mm": [
+       13.1,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.2,
+       "thumb": 1.5
+      },
+      "hold_disp_mm": 0.98,
+      "hold_rot_deg": 7.78,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 0.9913,
+      "mu": 0.925,
+      "mass": 0.229,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.8,
+      "stroke_mm": [
+       13.2,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.2,
+       "thumb": 1.6
+      },
+      "hold_disp_mm": 2.24,
+      "hold_rot_deg": 5.35,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9711166666666666,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8267,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 0.996,
+      "mu": 0.921,
+      "mass": 0.397,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.7,
+      "stroke_mm": [
+       12.9,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.1,
+       "thumb": 2.2
+      },
+      "hold_disp_mm": 2.93,
+      "hold_rot_deg": 10.99,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9866666666666667,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.92,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 0.987,
+      "mu": 0.836,
+      "mass": 0.211,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 3.8,
+      "stroke_mm": [
+       13.0,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": 1.4
+      },
+      "hold_disp_mm": 4.47,
+      "hold_rot_deg": 11.33,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9566666666666667,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.74,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 0.9888,
+      "mu": 0.911,
+      "mass": 0.389,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.5,
+      "stroke_mm": [
+       12.8,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": 2.2
+      },
+      "hold_disp_mm": 2.86,
+      "hold_rot_deg": 9.8,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9627833333333333,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.7767,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 0.9907,
+      "mu": 1.158,
+      "mass": 0.313,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       12.6,
+       25.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.2,
+       "thumb": 2.1
+      },
+      "hold_disp_mm": 2.94,
+      "hold_rot_deg": 9.75,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9688833333333333,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8133,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 0.9893,
+      "mu": 1.083,
+      "mass": 0.327,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.7,
+      "stroke_mm": [
+       12.9,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.2,
+       "thumb": 2.3
+      },
+      "hold_disp_mm": 2.1,
+      "hold_rot_deg": 6.26,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9644499999999999,
+      "robust_dirs": [
+       1.0,
+       0.965,
+       1.0,
+       1.0,
+       0.8217,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 0.9955,
+      "mu": 0.992,
+      "mass": 0.223,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.8,
+      "stroke_mm": [
+       12.9,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.2,
+       "thumb": 2.5
+      },
+      "hold_disp_mm": 2.28,
+      "hold_rot_deg": 10.43,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.985,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.91,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 0.9952,
+      "mu": 0.994,
+      "mass": 0.252,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       13.2,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.2,
+       "thumb": 0.0
+      },
+      "hold_disp_mm": 1.92,
+      "hold_rot_deg": 3.4,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9841666666666667,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.905,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.14,
+      "mass": 0.299,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.8,
+      "stroke_mm": [
+       13.1,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.2,
+       "thumb": 1.3
+      },
+      "hold_disp_mm": 1.56,
+      "hold_rot_deg": 6.71,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az0_w180",
+    "pose": 0,
+    "s": 0.01631,
+    "feasible": true,
+    "depth_mm": 178.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0149,
+      "mu": 0.937,
+      "mass": 0.338,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.0,
+       29.3
+      ],
+      "dist_mm": {
+       "pair_L": 23.8,
+       "pair_R": 26.8,
+       "thumb": 3.1
+      },
+      "hold_disp_mm": 30.3,
+      "hold_rot_deg": 1.08,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.046,
+      "reason": "no_grip",
+      "shape": 0.1495
+     },
+     {
+      "i": 1,
+      "q": 0.0177,
+      "mu": 0.874,
+      "mass": 0.261,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.0,
+       29.3
+      ],
+      "dist_mm": {
+       "pair_L": 22.6,
+       "pair_R": 24.9,
+       "thumb": 1.4
+      },
+      "hold_disp_mm": 30.02,
+      "hold_rot_deg": 2.03,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1767
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az180_w0",
+    "pose": 0,
+    "s": 0.999,
+    "feasible": true,
+    "depth_mm": 118.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 1.067,
+      "mass": 0.336,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.9,
+      "stroke_mm": [
+       13.2,
+       24.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 3.12,
+      "hold_rot_deg": 4.34,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 0.99,
+      "mu": 0.825,
+      "mass": 0.239,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.7,
+      "stroke_mm": [
+       13.3,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 2.86,
+      "hold_rot_deg": 4.26,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9666666666666667,
+      "robust_dirs": [
+       1.0,
+       0.8,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 0.881,
+      "mass": 0.224,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.8,
+      "stroke_mm": [
+       13.5,
+       25.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.5,
+       "pair_R": -0.4,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 2.36,
+      "hold_rot_deg": 3.11,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.001,
+      "mass": 0.235,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.2,
+      "stroke_mm": [
+       13.4,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.4,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 2.47,
+      "hold_rot_deg": 3.75,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 1.123,
+      "mass": 0.357,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.5,
+      "stroke_mm": [
+       13.5,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 2.92,
+      "hold_rot_deg": 0.85,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.024,
+      "mass": 0.206,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.1,
+      "stroke_mm": [
+       13.3,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.3,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 2.91,
+      "hold_rot_deg": 2.08,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.099,
+      "mass": 0.3,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.1,
+      "stroke_mm": [
+       13.1,
+       24.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 3.57,
+      "hold_rot_deg": 3.5,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 0.814,
+      "mass": 0.288,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.3,
+      "stroke_mm": [
+       12.8,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.3,
+       "thumb": -0.0
+      },
+      "hold_disp_mm": 3.07,
+      "hold_rot_deg": 3.68,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 1.003,
+      "mass": 0.3,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.6,
+      "stroke_mm": [
+       13.3,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.4,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 2.72,
+      "hold_rot_deg": 1.95,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.111,
+      "mass": 0.231,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.2,
+      "stroke_mm": [
+       13.0,
+       24.6
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.4,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 3.77,
+      "hold_rot_deg": 4.36,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az180_w180",
+    "pose": 0,
+    "s": 0.01327,
+    "feasible": true,
+    "depth_mm": 178.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0153,
+      "mu": 0.901,
+      "mass": 0.312,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       28.9,
+       29.4
+      ],
+      "dist_mm": {
+       "pair_L": 25.3,
+       "pair_R": 24.7,
+       "thumb": 2.9
+      },
+      "hold_disp_mm": 30.01,
+      "hold_rot_deg": 0.34,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1526
+     },
+     {
+      "i": 1,
+      "q": 0.0113,
+      "mu": 0.866,
+      "mass": 0.223,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       28.9,
+       29.4
+      ],
+      "dist_mm": {
+       "pair_L": 28.1,
+       "pair_R": 27.0,
+       "thumb": 6.0
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1128
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az270_w0",
+    "pose": 0,
+    "s": 0.9995,
+    "feasible": true,
+    "depth_mm": 118.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 0.967,
+      "mass": 0.386,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.2,
+      "stroke_mm": [
+       10.5,
+       24.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.2,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 4.03,
+      "hold_rot_deg": 5.29,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.035,
+      "mass": 0.321,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.8,
+      "stroke_mm": [
+       10.3,
+       24.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.2,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 3.13,
+      "hold_rot_deg": 1.76,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 0.872,
+      "mass": 0.298,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.6,
+      "stroke_mm": [
+       10.8,
+       22.4
+      ],
+      "dist_mm": {
+       "pair_L": -0.5,
+       "pair_R": -0.4,
+       "thumb": 3.4
+      },
+      "hold_disp_mm": 5.37,
+      "hold_rot_deg": 3.98,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.176,
+      "mass": 0.395,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.4,
+      "stroke_mm": [
+       10.5,
+       24.5
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.2,
+       "thumb": 3.2
+      },
+      "hold_disp_mm": 2.33,
+      "hold_rot_deg": 4.33,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 1.053,
+      "mass": 0.265,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.2,
+      "stroke_mm": [
+       10.6,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 3.84,
+      "hold_rot_deg": 2.94,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 0.907,
+      "mass": 0.253,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.1,
+      "stroke_mm": [
+       10.7,
+       24.6
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 4.39,
+      "hold_rot_deg": 4.64,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 0.944,
+      "mass": 0.361,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.8,
+      "stroke_mm": [
+       10.5,
+       23.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 4.64,
+      "hold_rot_deg": 0.93,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 0.995,
+      "mu": 1.022,
+      "mass": 0.375,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       10.5,
+       24.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.2,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 4.39,
+      "hold_rot_deg": 5.96,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9833333333333334,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       0.9617,
+       0.9383,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 1.096,
+      "mass": 0.22,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.1,
+      "stroke_mm": [
+       10.5,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.3,
+       "thumb": 2.2
+      },
+      "hold_disp_mm": 3.45,
+      "hold_rot_deg": 2.49,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.071,
+      "mass": 0.23,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.3,
+      "stroke_mm": [
+       10.7,
+       23.9
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 2.99,
+      "hold_rot_deg": 2.49,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az270_w180",
+    "pose": 0,
+    "s": 0.0135,
+    "feasible": true,
+    "depth_mm": 178.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0107,
+      "mu": 1.025,
+      "mass": 0.269,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       28.9,
+       29.4
+      ],
+      "dist_mm": {
+       "pair_L": 28.4,
+       "pair_R": 29.7,
+       "thumb": 6.4
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.36,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1066
+     },
+     {
+      "i": 1,
+      "q": 0.0163,
+      "mu": 1.186,
+      "mass": 0.22,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       28.9,
+       29.4
+      ],
+      "dist_mm": {
+       "pair_L": 24.9,
+       "pair_R": 24.0,
+       "thumb": 2.1
+      },
+      "hold_disp_mm": 30.08,
+      "hold_rot_deg": 0.62,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1634
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az90_w0",
+    "pose": 0,
+    "s": 0.99949,
+    "feasible": true,
+    "depth_mm": 118.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.9949,
+      "mu": 0.924,
+      "mass": 0.364,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.3,
+      "stroke_mm": [
+       10.6,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": 5.1
+      },
+      "hold_disp_mm": 3.6,
+      "hold_rot_deg": 13.65,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.98305,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       0.8983,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 0.936,
+      "mass": 0.286,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.4,
+      "stroke_mm": [
+       10.9,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": 4.9
+      },
+      "hold_disp_mm": 0.96,
+      "hold_rot_deg": 11.53,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 1.141,
+      "mass": 0.212,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.4,
+      "stroke_mm": [
+       10.8,
+       25.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": 2.1
+      },
+      "hold_disp_mm": 1.72,
+      "hold_rot_deg": 5.68,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.056,
+      "mass": 0.24,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.8,
+      "stroke_mm": [
+       11.0,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.4,
+       "thumb": 5.0
+      },
+      "hold_disp_mm": 1.07,
+      "hold_rot_deg": 11.45,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 1.105,
+      "mass": 0.279,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 9.1,
+      "stroke_mm": [
+       11.0,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": 5.0
+      },
+      "hold_disp_mm": 1.33,
+      "hold_rot_deg": 11.98,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.107,
+      "mass": 0.352,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.9,
+      "stroke_mm": [
+       10.8,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": 4.9
+      },
+      "hold_disp_mm": 0.73,
+      "hold_rot_deg": 4.1,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.008,
+      "mass": 0.348,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.7,
+      "stroke_mm": [
+       10.8,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": 4.0
+      },
+      "hold_disp_mm": 0.87,
+      "hold_rot_deg": 5.86,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 1.071,
+      "mass": 0.375,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.9,
+      "stroke_mm": [
+       10.8,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": 4.6
+      },
+      "hold_disp_mm": 0.64,
+      "hold_rot_deg": 0.87,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 0.934,
+      "mass": 0.249,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 9.3,
+      "stroke_mm": [
+       11.0,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": 5.0
+      },
+      "hold_disp_mm": 0.58,
+      "hold_rot_deg": 10.26,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.015,
+      "mass": 0.398,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.7,
+      "stroke_mm": [
+       10.9,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.3,
+       "thumb": 5.0
+      },
+      "hold_disp_mm": 1.13,
+      "hold_rot_deg": 11.17,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P0_oblique_az90_w180",
+    "pose": 0,
+    "s": 0.01561,
+    "feasible": true,
+    "depth_mm": 178.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0145,
+      "mu": 1.068,
+      "mass": 0.205,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.0,
+       29.3
+      ],
+      "dist_mm": {
+       "pair_L": 27.6,
+       "pair_R": 27.2,
+       "thumb": 3.0
+      },
+      "hold_disp_mm": 30.05,
+      "hold_rot_deg": 0.18,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1453
+     },
+     {
+      "i": 1,
+      "q": 0.0167,
+      "mu": 1.024,
+      "mass": 0.256,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.1,
+       29.1
+      ],
+      "dist_mm": {
+       "pair_L": 26.9,
+       "pair_R": 25.4,
+       "thumb": 1.6
+      },
+      "hold_disp_mm": 30.12,
+      "hold_rot_deg": 1.23,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1669
+     }
+    ]
+   },
+   {
+    "label": "P0_top_w0",
+    "pose": 0,
+    "s": 0.99895,
+    "feasible": true,
+    "depth_mm": 112.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 0.965,
+      "mass": 0.258,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 3.3,
+      "stroke_mm": [
+       13.4,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": 0.6,
+       "thumb": 1.3
+      },
+      "hold_disp_mm": 0.59,
+      "hold_rot_deg": 2.62,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.083,
+      "mass": 0.38,
+      "touched": [
+       "pair_L2",
+       "pair_R1",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.9,
+      "stroke_mm": [
+       13.7,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.0,
+       "thumb": 2.2
+      },
+      "hold_disp_mm": 0.52,
+      "hold_rot_deg": 1.75,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 0.858,
+      "mass": 0.392,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.2,
+      "stroke_mm": [
+       13.5,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 0.3,
+       "thumb": 2.1
+      },
+      "hold_disp_mm": 0.47,
+      "hold_rot_deg": 4.05,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 0.868,
+      "mass": 0.387,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.0,
+      "stroke_mm": [
+       13.9,
+       23.6
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.1,
+       "thumb": 3.6
+      },
+      "hold_disp_mm": 0.95,
+      "hold_rot_deg": 0.69,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 0.895,
+      "mass": 0.341,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.7,
+      "stroke_mm": [
+       13.6,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 0.3,
+       "thumb": 2.0
+      },
+      "hold_disp_mm": 0.46,
+      "hold_rot_deg": 4.69,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 0.979,
+      "mass": 0.38,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.1,
+      "stroke_mm": [
+       13.4,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": 0.8,
+       "pair_R": -0.1,
+       "thumb": 1.2
+      },
+      "hold_disp_mm": 0.87,
+      "hold_rot_deg": 1.16,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.037,
+      "mass": 0.356,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.6,
+      "stroke_mm": [
+       13.6,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.1,
+       "thumb": 1.7
+      },
+      "hold_disp_mm": 0.18,
+      "hold_rot_deg": 1.83,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 0.968,
+      "mass": 0.307,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 3.5,
+      "stroke_mm": [
+       13.4,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 0.2,
+       "thumb": 2.4
+      },
+      "hold_disp_mm": 0.68,
+      "hold_rot_deg": 3.77,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 0.9895,
+      "mu": 0.932,
+      "mass": 0.393,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.2,
+      "stroke_mm": [
+       13.1,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": 0.9,
+       "pair_R": -0.1,
+       "thumb": 0.9
+      },
+      "hold_disp_mm": 1.35,
+      "hold_rot_deg": 2.66,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.965,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.79,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 0.884,
+      "mass": 0.28,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.5,
+      "stroke_mm": [
+       13.6,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": 0.6
+      },
+      "hold_disp_mm": 0.6,
+      "hold_rot_deg": 0.7,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P0_top_w120",
+    "pose": 0,
+    "s": 0.99818,
+    "feasible": true,
+    "depth_mm": 112.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 1.115,
+      "mass": 0.215,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.8,
+      "stroke_mm": [
+       9.0,
+       24.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.2,
+       "thumb": 1.2
+      },
+      "hold_disp_mm": 1.37,
+      "hold_rot_deg": 5.76,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.105,
+      "mass": 0.208,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.1,
+      "stroke_mm": [
+       9.2,
+       24.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.3,
+       "thumb": 3.0
+      },
+      "hold_disp_mm": 1.42,
+      "hold_rot_deg": 5.78,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 0.9917,
+      "mu": 0.84,
+      "mass": 0.206,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.6,
+      "stroke_mm": [
+       8.8,
+       24.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.2,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 3.54,
+      "hold_rot_deg": 9.61,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9722166666666666,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       0.8333,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 0.9953,
+      "mu": 0.883,
+      "mass": 0.397,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.6,
+      "stroke_mm": [
+       8.9,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.1,
+       "thumb": 0.4
+      },
+      "hold_disp_mm": 2.78,
+      "hold_rot_deg": 5.16,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9844499999999999,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       0.9067,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 0.9948,
+      "mu": 1.002,
+      "mass": 0.22,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.8,
+      "stroke_mm": [
+       8.8,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.2,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 2.0,
+      "hold_rot_deg": 7.67,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9827833333333333,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       0.8967,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 0.809,
+      "mass": 0.28,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.8,
+      "stroke_mm": [
+       8.2,
+       24.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.2,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 1.93,
+      "hold_rot_deg": 3.85,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.157,
+      "mass": 0.249,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.0,
+      "stroke_mm": [
+       8.1,
+       23.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 1.21,
+      "hold_rot_deg": 6.25,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 1.046,
+      "mass": 0.242,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.3,
+      "stroke_mm": [
+       8.2,
+       23.5
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 1.36,
+      "hold_rot_deg": 4.28,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 0.893,
+      "mass": 0.232,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.7,
+      "stroke_mm": [
+       8.7,
+       24.5
+      ],
+      "dist_mm": {
+       "pair_L": -0.4,
+       "pair_R": -0.3,
+       "thumb": 0.6
+      },
+      "hold_disp_mm": 1.6,
+      "hold_rot_deg": 5.87,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.09,
+      "mass": 0.352,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.3,
+      "stroke_mm": [
+       8.2,
+       23.4
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": 0.2
+      },
+      "hold_disp_mm": 1.37,
+      "hold_rot_deg": 1.11,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P0_top_w240",
+    "pose": 0,
+    "s": 0.99809,
+    "feasible": true,
+    "depth_mm": 112.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 0.879,
+      "mass": 0.302,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.2,
+      "stroke_mm": [
+       9.3,
+       24.0
+      ],
+      "dist_mm": {
+       "pair_L": 0.7,
+       "pair_R": -0.5,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 3.38,
+      "hold_rot_deg": 7.43,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.058,
+      "mass": 0.202,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.6,
+      "stroke_mm": [
+       8.5,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.2,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 2.08,
+      "hold_rot_deg": 7.61,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 0.9863,
+      "mu": 0.91,
+      "mass": 0.399,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.8,
+      "stroke_mm": [
+       6.8,
+       22.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.2,
+       "thumb": 1.9
+      },
+      "hold_disp_mm": 6.3,
+      "hold_rot_deg": 12.32,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.95445,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.7267,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 0.981,
+      "mass": 0.32,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.1,
+      "stroke_mm": [
+       8.6,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": 0.7,
+       "pair_R": -0.4,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 2.9,
+      "hold_rot_deg": 6.91,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 0.805,
+      "mass": 0.285,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.6,
+      "stroke_mm": [
+       9.2,
+       23.4
+      ],
+      "dist_mm": {
+       "pair_L": 2.0,
+       "pair_R": -0.2,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 2.4,
+      "hold_rot_deg": 8.36,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 0.9946,
+      "mu": 0.869,
+      "mass": 0.359,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.9,
+      "stroke_mm": [
+       8.5,
+       24.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.4,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 4.08,
+      "hold_rot_deg": 6.62,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.98195,
+      "robust_dirs": [
+       1.0,
+       0.8917,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.138,
+      "mass": 0.388,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.3,
+      "stroke_mm": [
+       6.8,
+       21.9
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.2,
+       "thumb": 2.2
+      },
+      "hold_disp_mm": 6.3,
+      "hold_rot_deg": 12.1,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 1.079,
+      "mass": 0.327,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.1,
+      "stroke_mm": [
+       8.2,
+       23.7
+      ],
+      "dist_mm": {
+       "pair_L": 1.5,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 4.09,
+      "hold_rot_deg": 6.24,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 1.128,
+      "mass": 0.375,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.6,
+      "stroke_mm": [
+       7.8,
+       22.8
+      ],
+      "dist_mm": {
+       "pair_L": 1.0,
+       "pair_R": -0.4,
+       "thumb": 1.5
+      },
+      "hold_disp_mm": 3.79,
+      "hold_rot_deg": 7.79,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.067,
+      "mass": 0.233,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.3,
+      "stroke_mm": [
+       9.1,
+       23.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.5,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 3.32,
+      "hold_rot_deg": 8.38,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az0_w0",
+    "pose": 1,
+    "s": 0.99046,
+    "feasible": true,
+    "depth_mm": 117.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.984,
+      "mu": 0.839,
+      "mass": 0.383,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 9.9,
+      "stroke_mm": [
+       12.4,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.4,
+       "thumb": 0.3
+      },
+      "hold_disp_mm": 0.95,
+      "hold_rot_deg": 4.92,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9466666666666667,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.68,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 0.9882,
+      "mu": 1.001,
+      "mass": 0.238,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.4,
+      "stroke_mm": [
+       12.6,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.3,
+       "thumb": 0.4
+      },
+      "hold_disp_mm": 0.89,
+      "hold_rot_deg": 4.32,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9608333333333333,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.765,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 0.9859,
+      "mu": 0.807,
+      "mass": 0.346,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.5,
+      "stroke_mm": [
+       12.8,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.2,
+       "thumb": 0.3
+      },
+      "hold_disp_mm": 0.81,
+      "hold_rot_deg": 5.34,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9530500000000001,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.7183,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.192,
+      "mass": 0.287,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.8,
+      "stroke_mm": [
+       11.5,
+       24.6
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 1.84,
+      "hold_rot_deg": 7.24,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 0.9934,
+      "mu": 1.124,
+      "mass": 0.273,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.7,
+      "stroke_mm": [
+       12.2,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.4,
+       "thumb": 0.2
+      },
+      "hold_disp_mm": 1.17,
+      "hold_rot_deg": 5.69,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.97805,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8683,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 0.9904,
+      "mu": 1.162,
+      "mass": 0.339,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 9.3,
+      "stroke_mm": [
+       13.0,
+       24.9
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 1.03,
+      "hold_rot_deg": 3.21,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.96805,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8083,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 0.9897,
+      "mu": 0.839,
+      "mass": 0.21,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.3,
+      "stroke_mm": [
+       13.4,
+       24.4
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 1.35,
+      "hold_rot_deg": 3.57,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9658333333333333,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.795,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 0.9956,
+      "mu": 0.85,
+      "mass": 0.252,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.2,
+      "stroke_mm": [
+       13.0,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.0,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 2.33,
+      "hold_rot_deg": 8.17,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9852833333333333,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.9117,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 0.9905,
+      "mu": 0.884,
+      "mass": 0.21,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.2,
+      "stroke_mm": [
+       12.9,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.2,
+       "thumb": 0.1
+      },
+      "hold_disp_mm": 0.94,
+      "hold_rot_deg": 3.97,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9683333333333334,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.81,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 0.9868,
+      "mu": 1.183,
+      "mass": 0.358,
+      "touched": [
+       "pair_L1",
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 8.4,
+      "stroke_mm": [
+       12.6,
+       25.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.4,
+       "thumb": 0.5
+      },
+      "hold_disp_mm": 1.01,
+      "hold_rot_deg": 4.66,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9558333333333334,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.735,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az0_w180",
+    "pose": 1,
+    "s": 0.01703,
+    "feasible": true,
+    "depth_mm": 177.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0142,
+      "mu": 0.895,
+      "mass": 0.359,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.1,
+       29.1
+      ],
+      "dist_mm": {
+       "pair_L": 27.5,
+       "pair_R": 25.0,
+       "thumb": 3.4
+      },
+      "hold_disp_mm": 30.36,
+      "hold_rot_deg": 0.27,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1424
+     },
+     {
+      "i": 1,
+      "q": 0.0198,
+      "mu": 1.108,
+      "mass": 0.201,
+      "touched": [],
+      "push_mm": 3.3,
+      "stroke_mm": [
+       29.0,
+       29.2
+      ],
+      "dist_mm": {
+       "pair_L": 23.7,
+       "pair_R": 22.5,
+       "thumb": 0.1
+      },
+      "hold_disp_mm": 30.21,
+      "hold_rot_deg": 2.25,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1981
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az180_w0",
+    "pose": 1,
+    "s": 0.99013,
+    "feasible": true,
+    "depth_mm": 117.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.9982,
+      "mu": 1.181,
+      "mass": 0.324,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.9,
+      "stroke_mm": [
+       9.2,
+       23.3
+      ],
+      "dist_mm": {
+       "pair_L": 0.9,
+       "pair_R": -0.3,
+       "thumb": 1.0
+      },
+      "hold_disp_mm": 5.06,
+      "hold_rot_deg": 11.76,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9941666666666666,
+      "robust_dirs": [
+       1.0,
+       0.965,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.081,
+      "mass": 0.312,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 3.5,
+      "stroke_mm": [
+       10.1,
+       21.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.4,
+       "thumb": 2.1
+      },
+      "hold_disp_mm": 6.86,
+      "hold_rot_deg": 7.52,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 0.983,
+      "mu": 1.155,
+      "mass": 0.241,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.3,
+      "stroke_mm": [
+       11.5,
+       23.6
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.5,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 6.37,
+      "hold_rot_deg": 6.45,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9433333333333334,
+      "robust_dirs": [
+       1.0,
+       0.66,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 0.9797,
+      "mu": 0.985,
+      "mass": 0.206,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.9,
+      "stroke_mm": [
+       11.2,
+       23.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.4,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 6.73,
+      "hold_rot_deg": 7.95,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9322166666666667,
+      "robust_dirs": [
+       1.0,
+       0.5933,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 0.99,
+      "mu": 0.963,
+      "mass": 0.28,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.1,
+      "stroke_mm": [
+       9.9,
+       22.6
+      ],
+      "dist_mm": {
+       "pair_L": 0.8,
+       "pair_R": -0.3,
+       "thumb": 1.5
+      },
+      "hold_disp_mm": 5.94,
+      "hold_rot_deg": 9.57,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9666666666666667,
+      "robust_dirs": [
+       1.0,
+       0.8,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.022,
+      "mass": 0.263,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.6,
+      "stroke_mm": [
+       7.2,
+       22.4
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.3,
+       "thumb": 1.0
+      },
+      "hold_disp_mm": 5.77,
+      "hold_rot_deg": 12.37,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 0.801,
+      "mass": 0.326,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.0,
+      "stroke_mm": [
+       11.0,
+       23.2
+      ],
+      "dist_mm": {
+       "pair_L": 0.7,
+       "pair_R": -0.3,
+       "thumb": 1.0
+      },
+      "hold_disp_mm": 5.43,
+      "hold_rot_deg": 9.21,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 0.9712,
+      "mu": 0.832,
+      "mass": 0.341,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 3.8,
+      "stroke_mm": [
+       10.3,
+       22.5
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.4,
+       "thumb": 0.1
+      },
+      "hold_disp_mm": 8.01,
+      "hold_rot_deg": 8.25,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9041666666666667,
+      "robust_dirs": [
+       1.0,
+       0.425,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 0.9825,
+      "mu": 1.168,
+      "mass": 0.395,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       10.0,
+       22.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.3,
+       "thumb": 1.4
+      },
+      "hold_disp_mm": 8.27,
+      "hold_rot_deg": 5.47,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9416666666666668,
+      "robust_dirs": [
+       1.0,
+       0.65,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 0.9967,
+      "mu": 1.189,
+      "mass": 0.217,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.0,
+      "stroke_mm": [
+       11.0,
+       24.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": -0.4,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 4.26,
+      "hold_rot_deg": 7.53,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9888833333333333,
+      "robust_dirs": [
+       1.0,
+       0.9333,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az180_w180",
+    "pose": 1,
+    "s": 0.01124,
+    "feasible": true,
+    "depth_mm": 177.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0113,
+      "mu": 1.157,
+      "mass": 0.214,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       28.9,
+       29.4
+      ],
+      "dist_mm": {
+       "pair_L": 29.3,
+       "pair_R": 27.8,
+       "thumb": 5.8
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1129
+     },
+     {
+      "i": 1,
+      "q": 0.0112,
+      "mu": 0.955,
+      "mass": 0.336,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       28.9,
+       29.4
+      ],
+      "dist_mm": {
+       "pair_L": 27.7,
+       "pair_R": 28.5,
+       "thumb": 6.0
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.09,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1119
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az270_w0",
+    "pose": 1,
+    "s": 0.90799,
+    "feasible": true,
+    "depth_mm": 117.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 9,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0858,
+      "mu": 0.818,
+      "mass": 0.379,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.0,
+      "stroke_mm": [
+       9.0,
+       21.2
+      ],
+      "dist_mm": {
+       "pair_L": 0.6,
+       "pair_R": -0.2,
+       "thumb": 2.9
+      },
+      "hold_disp_mm": 10.43,
+      "hold_rot_deg": 16.78,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.818,
+      "reason": "slip",
+      "shape": 0.8575
+     },
+     {
+      "i": 1,
+      "q": 0.9942,
+      "mu": 1.181,
+      "mass": 0.283,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.1,
+      "stroke_mm": [
+       9.3,
+       21.6
+      ],
+      "dist_mm": {
+       "pair_L": 2.7,
+       "pair_R": -0.3,
+       "thumb": 2.1
+      },
+      "hold_disp_mm": 6.67,
+      "hold_rot_deg": 12.91,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.98055,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.8833,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 1.111,
+      "mass": 0.358,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       8.7,
+       22.1
+      ],
+      "dist_mm": {
+       "pair_L": 0.1,
+       "pair_R": -0.3,
+       "thumb": 3.1
+      },
+      "hold_disp_mm": 4.82,
+      "hold_rot_deg": 6.38,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.098,
+      "mass": 0.238,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.1,
+      "stroke_mm": [
+       9.6,
+       23.0
+      ],
+      "dist_mm": {
+       "pair_L": 0.2,
+       "pair_R": -0.3,
+       "thumb": 3.2
+      },
+      "hold_disp_mm": 5.32,
+      "hold_rot_deg": 9.23,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 1.062,
+      "mass": 0.399,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.2,
+      "stroke_mm": [
+       8.8,
+       22.1
+      ],
+      "dist_mm": {
+       "pair_L": 0.0,
+       "pair_R": -0.2,
+       "thumb": 2.7
+      },
+      "hold_disp_mm": 7.18,
+      "hold_rot_deg": 10.84,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.018,
+      "mass": 0.223,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 3.2,
+      "stroke_mm": [
+       9.1,
+       21.8
+      ],
+      "dist_mm": {
+       "pair_L": 0.5,
+       "pair_R": -0.3,
+       "thumb": 3.2
+      },
+      "hold_disp_mm": 7.93,
+      "hold_rot_deg": 9.06,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.179,
+      "mass": 0.207,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.7,
+      "stroke_mm": [
+       9.1,
+       21.3
+      ],
+      "dist_mm": {
+       "pair_L": 1.2,
+       "pair_R": -0.2,
+       "thumb": 3.1
+      },
+      "hold_disp_mm": 8.1,
+      "hold_rot_deg": 10.34,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 0.848,
+      "mass": 0.32,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.3,
+      "stroke_mm": [
+       9.2,
+       21.5
+      ],
+      "dist_mm": {
+       "pair_L": 0.4,
+       "pair_R": -0.2,
+       "thumb": 4.1
+      },
+      "hold_disp_mm": 6.9,
+      "hold_rot_deg": 10.53,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 1.028,
+      "mass": 0.374,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.5,
+      "stroke_mm": [
+       8.6,
+       22.1
+      ],
+      "dist_mm": {
+       "pair_L": 0.4,
+       "pair_R": -0.3,
+       "thumb": 2.5
+      },
+      "hold_disp_mm": 4.51,
+      "hold_rot_deg": 4.29,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.195,
+      "mass": 0.211,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.7,
+      "stroke_mm": [
+       8.4,
+       22.4
+      ],
+      "dist_mm": {
+       "pair_L": 0.9,
+       "pair_R": -0.3,
+       "thumb": 2.6
+      },
+      "hold_disp_mm": 5.64,
+      "hold_rot_deg": 3.25,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az270_w180",
+    "pose": 1,
+    "s": 0.01287,
+    "feasible": true,
+    "depth_mm": 177.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0143,
+      "mu": 0.853,
+      "mass": 0.3,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.0,
+       29.2
+      ],
+      "dist_mm": {
+       "pair_L": 26.2,
+       "pair_R": 26.0,
+       "thumb": 3.4
+      },
+      "hold_disp_mm": 30.02,
+      "hold_rot_deg": 0.2,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1429
+     },
+     {
+      "i": 1,
+      "q": 0.0115,
+      "mu": 0.897,
+      "mass": 0.225,
+      "touched": [],
+      "push_mm": 0.5,
+      "stroke_mm": [
+       29.0,
+       29.3
+      ],
+      "dist_mm": {
+       "pair_L": 27.6,
+       "pair_R": 28.5,
+       "thumb": 5.7
+      },
+      "hold_disp_mm": 30.02,
+      "hold_rot_deg": 0.15,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1145
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az90_w0",
+    "pose": 1,
+    "s": 1.0,
+    "feasible": true,
+    "depth_mm": 117.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 1.044,
+      "mass": 0.239,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.6,
+      "stroke_mm": [
+       9.2,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 4.18,
+      "hold_rot_deg": 4.69,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.152,
+      "mass": 0.372,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.9,
+      "stroke_mm": [
+       9.2,
+       24.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 3.18,
+      "hold_rot_deg": 7.23,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 0.814,
+      "mass": 0.396,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       9.2,
+       23.7
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 4.54,
+      "hold_rot_deg": 4.14,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.046,
+      "mass": 0.317,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.3,
+      "stroke_mm": [
+       8.9,
+       23.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 5.01,
+      "hold_rot_deg": 7.31,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 1.063,
+      "mass": 0.322,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.7,
+      "stroke_mm": [
+       9.6,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 3.91,
+      "hold_rot_deg": 3.65,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.115,
+      "mass": 0.331,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.3,
+      "stroke_mm": [
+       9.3,
+       23.8
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 4.35,
+      "hold_rot_deg": 4.21,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.063,
+      "mass": 0.371,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.5,
+      "stroke_mm": [
+       9.2,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 4.03,
+      "hold_rot_deg": 4.29,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 0.903,
+      "mass": 0.308,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.6,
+      "stroke_mm": [
+       9.2,
+       23.8
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 4.34,
+      "hold_rot_deg": 4.52,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 0.848,
+      "mass": 0.241,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.1,
+      "stroke_mm": [
+       9.0,
+       24.9
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 2.99,
+      "hold_rot_deg": 3.47,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.143,
+      "mass": 0.269,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.1,
+      "stroke_mm": [
+       9.4,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.3,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 3.9,
+      "hold_rot_deg": 4.08,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P1_oblique_az90_w180",
+    "pose": 1,
+    "s": 0.01593,
+    "feasible": true,
+    "depth_mm": 177.5,
+    "blocked_by": "table",
+    "n_sim": 2,
+    "succ": 0,
+    "n_tr": 2,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.0126,
+      "mu": 1.035,
+      "mass": 0.372,
+      "touched": [],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       29.2,
+       28.9
+      ],
+      "dist_mm": {
+       "pair_L": 29.4,
+       "pair_R": 26.1,
+       "thumb": 4.7
+      },
+      "hold_disp_mm": 30.27,
+      "hold_rot_deg": 3.52,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.046,
+      "reason": "no_grip",
+      "shape": 0.1256
+     },
+     {
+      "i": 1,
+      "q": 0.0193,
+      "mu": 1.014,
+      "mass": 0.383,
+      "touched": [],
+      "push_mm": 1.8,
+      "stroke_mm": [
+       29.2,
+       29.0
+      ],
+      "dist_mm": {
+       "pair_L": 27.3,
+       "pair_R": 21.9,
+       "thumb": 0.2
+      },
+      "hold_disp_mm": 30.03,
+      "hold_rot_deg": 0.2,
+      "success": 0,
+      "robust": 0.0,
+      "hold_frac": 0.045,
+      "reason": "no_grip",
+      "shape": 0.1929
+     }
+    ]
+   },
+   {
+    "label": "P1_top_w0",
+    "pose": 1,
+    "s": 1.0,
+    "feasible": true,
+    "depth_mm": 112.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 0.812,
+      "mass": 0.389,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.1,
+      "stroke_mm": [
+       7.3,
+       23.3
+      ],
+      "dist_mm": {
+       "pair_L": 2.5,
+       "pair_R": -0.3,
+       "thumb": 3.7
+      },
+      "hold_disp_mm": 1.41,
+      "hold_rot_deg": 3.3,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.129,
+      "mass": 0.26,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.2,
+      "stroke_mm": [
+       7.2,
+       23.6
+      ],
+      "dist_mm": {
+       "pair_L": 2.3,
+       "pair_R": -0.4,
+       "thumb": 3.7
+      },
+      "hold_disp_mm": 3.31,
+      "hold_rot_deg": 6.92,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 1.107,
+      "mass": 0.391,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 1.8,
+      "stroke_mm": [
+       7.4,
+       23.2
+      ],
+      "dist_mm": {
+       "pair_L": 2.4,
+       "pair_R": -0.3,
+       "thumb": 3.6
+      },
+      "hold_disp_mm": 4.06,
+      "hold_rot_deg": 7.46,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.062,
+      "mass": 0.223,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.1,
+      "stroke_mm": [
+       8.1,
+       23.9
+      ],
+      "dist_mm": {
+       "pair_L": 2.3,
+       "pair_R": -0.3,
+       "thumb": 2.7
+      },
+      "hold_disp_mm": 4.97,
+      "hold_rot_deg": 8.14,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 0.848,
+      "mass": 0.284,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 3.2,
+      "stroke_mm": [
+       7.4,
+       23.1
+      ],
+      "dist_mm": {
+       "pair_L": 2.9,
+       "pair_R": -0.4,
+       "thumb": 3.8
+      },
+      "hold_disp_mm": 2.16,
+      "hold_rot_deg": 3.91,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.068,
+      "mass": 0.232,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.4,
+      "stroke_mm": [
+       7.4,
+       23.2
+      ],
+      "dist_mm": {
+       "pair_L": 2.8,
+       "pair_R": -0.4,
+       "thumb": 3.8
+      },
+      "hold_disp_mm": 2.54,
+      "hold_rot_deg": 4.02,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.154,
+      "mass": 0.392,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.1,
+      "stroke_mm": [
+       7.6,
+       23.6
+      ],
+      "dist_mm": {
+       "pair_L": 2.4,
+       "pair_R": -0.3,
+       "thumb": 3.2
+      },
+      "hold_disp_mm": 4.38,
+      "hold_rot_deg": 8.8,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 1.11,
+      "mass": 0.201,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 7.2,
+      "stroke_mm": [
+       8.5,
+       23.1
+      ],
+      "dist_mm": {
+       "pair_L": 1.4,
+       "pair_R": -0.5,
+       "thumb": 4.9
+      },
+      "hold_disp_mm": 2.55,
+      "hold_rot_deg": 1.89,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 1.026,
+      "mass": 0.284,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.0,
+      "stroke_mm": [
+       7.4,
+       22.8
+      ],
+      "dist_mm": {
+       "pair_L": 2.6,
+       "pair_R": -0.3,
+       "thumb": 3.8
+      },
+      "hold_disp_mm": 1.08,
+      "hold_rot_deg": 1.68,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.018,
+      "mass": 0.32,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.1,
+      "stroke_mm": [
+       7.3,
+       23.1
+      ],
+      "dist_mm": {
+       "pair_L": 2.9,
+       "pair_R": -0.3,
+       "thumb": 3.7
+      },
+      "hold_disp_mm": 2.35,
+      "hold_rot_deg": 2.73,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P1_top_w120",
+    "pose": 1,
+    "s": 0.99992,
+    "feasible": true,
+    "depth_mm": 112.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 1.0,
+      "mu": 0.856,
+      "mass": 0.388,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.2,
+      "stroke_mm": [
+       11.7,
+       24.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 2.59,
+      "hold_rot_deg": 7.04,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.047,
+      "mass": 0.258,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.8,
+      "stroke_mm": [
+       12.2,
+       24.4
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.0,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 1.92,
+      "hold_rot_deg": 1.95,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 1.116,
+      "mass": 0.204,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.1,
+      "stroke_mm": [
+       12.2,
+       23.8
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": 0.0,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 2.06,
+      "hold_rot_deg": 11.6,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.175,
+      "mass": 0.386,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 6.2,
+      "stroke_mm": [
+       11.8,
+       23.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": 0.1,
+       "thumb": 2.4
+      },
+      "hold_disp_mm": 2.89,
+      "hold_rot_deg": 4.15,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 0.9992,
+      "mu": 0.812,
+      "mass": 0.258,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.0,
+      "stroke_mm": [
+       12.1,
+       25.2
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.1,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 1.75,
+      "hold_rot_deg": 9.0,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9975,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.985,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.149,
+      "mass": 0.24,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.8,
+      "stroke_mm": [
+       11.6,
+       23.8
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 3.57,
+      "hold_rot_deg": 4.47,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 0.874,
+      "mass": 0.392,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.0,
+      "stroke_mm": [
+       11.7,
+       23.4
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.1,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 1.85,
+      "hold_rot_deg": 10.94,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 1.002,
+      "mass": 0.353,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.0,
+      "stroke_mm": [
+       12.0,
+       25.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.2,
+       "pair_R": -0.0,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 1.54,
+      "hold_rot_deg": 1.48,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 0.864,
+      "mass": 0.26,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.9,
+      "stroke_mm": [
+       12.1,
+       25.3
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.1,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 1.45,
+      "hold_rot_deg": 7.69,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.003,
+      "mass": 0.265,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.5,
+      "stroke_mm": [
+       11.8,
+       24.1
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": 0.8,
+       "thumb": -0.3
+      },
+      "hold_disp_mm": 3.64,
+      "hold_rot_deg": 6.6,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   },
+   {
+    "label": "P1_top_w240",
+    "pose": 1,
+    "s": 0.99974,
+    "feasible": true,
+    "depth_mm": 112.5,
+    "blocked_by": "table",
+    "n_sim": 10,
+    "succ": 10,
+    "n_tr": 10,
+    "trials": [
+     {
+      "i": 0,
+      "q": 0.9974,
+      "mu": 0.964,
+      "mass": 0.348,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 1.8,
+      "stroke_mm": [
+       6.9,
+       24.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 3.4,
+       "thumb": 0.9
+      },
+      "hold_disp_mm": 2.15,
+      "hold_rot_deg": 2.75,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 0.9913833333333333,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.9483,
+       1.0
+      ]
+     },
+     {
+      "i": 1,
+      "q": 1.0,
+      "mu": 1.13,
+      "mass": 0.259,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.6,
+      "stroke_mm": [
+       6.8,
+       24.4
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 3.2,
+       "thumb": 1.1
+      },
+      "hold_disp_mm": 1.34,
+      "hold_rot_deg": 1.92,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 2,
+      "q": 1.0,
+      "mu": 0.928,
+      "mass": 0.316,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 5.6,
+      "stroke_mm": [
+       6.9,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": 0.7,
+       "pair_R": -0.1,
+       "thumb": 0.1
+      },
+      "hold_disp_mm": 2.16,
+      "hold_rot_deg": 4.4,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 3,
+      "q": 1.0,
+      "mu": 1.149,
+      "mass": 0.279,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 4.7,
+      "stroke_mm": [
+       7.5,
+       24.5
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": -0.2,
+       "thumb": -0.2
+      },
+      "hold_disp_mm": 1.3,
+      "hold_rot_deg": 5.29,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 4,
+      "q": 1.0,
+      "mu": 1.065,
+      "mass": 0.383,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 1.9,
+      "stroke_mm": [
+       6.5,
+       24.9
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 3.4,
+       "thumb": 0.4
+      },
+      "hold_disp_mm": 1.49,
+      "hold_rot_deg": 2.2,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 5,
+      "q": 1.0,
+      "mu": 1.005,
+      "mass": 0.332,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.7,
+      "stroke_mm": [
+       7.0,
+       25.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.3,
+       "pair_R": 3.5,
+       "thumb": 1.9
+      },
+      "hold_disp_mm": 1.21,
+      "hold_rot_deg": 0.94,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 6,
+      "q": 1.0,
+      "mu": 1.04,
+      "mass": 0.355,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 1.6,
+      "stroke_mm": [
+       6.3,
+       24.8
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 3.3,
+       "thumb": -0.1
+      },
+      "hold_disp_mm": 1.88,
+      "hold_rot_deg": 4.6,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 7,
+      "q": 1.0,
+      "mu": 0.949,
+      "mass": 0.204,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 2.4,
+      "stroke_mm": [
+       7.4,
+       22.5
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 3.4,
+       "thumb": 2.6
+      },
+      "hold_disp_mm": 3.94,
+      "hold_rot_deg": 3.1,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 8,
+      "q": 1.0,
+      "mu": 0.932,
+      "mass": 0.382,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 1.4,
+      "stroke_mm": [
+       7.2,
+       22.9
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 3.5,
+       "thumb": 2.4
+      },
+      "hold_disp_mm": 3.46,
+      "hold_rot_deg": 2.15,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "i": 9,
+      "q": 1.0,
+      "mu": 1.038,
+      "mass": 0.367,
+      "touched": [
+       "pair_L2",
+       "pair_R2",
+       "thumb2"
+      ],
+      "push_mm": 1.3,
+      "stroke_mm": [
+       7.1,
+       23.0
+      ],
+      "dist_mm": {
+       "pair_L": -0.1,
+       "pair_R": 3.8,
+       "thumb": 1.9
+      },
+      "hold_disp_mm": 2.94,
+      "hold_rot_deg": 2.45,
+      "success": 1,
+      "reason": "",
+      "shape": 1.0,
+      "robust": 1.0,
+      "robust_dirs": [
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

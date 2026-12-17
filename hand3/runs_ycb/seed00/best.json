@@ -1,0 +1,9204 @@
+{
+ "design": {
+  "pair_spacing_mm": 61.610946090468914,
+  "thumb_gap_mm": 76.47521080955485,
+  "pair_open_deg": 13.91750748958598,
+  "thumb_open_deg": 17.576558239813057,
+  "pair_toein_deg": 22.548742017472225,
+  "pair_splay_deg": -4.977909896572541,
+  "thumb_yaw_deg": 4.24439403818322,
+  "pair_L1_mm": 73.83139606537182,
+  "pair_L2_mm": 69.3393555580857,
+  "thumb_L1_mm": 94.60662226504756,
+  "thumb_L2_mm": 45.467575982083375,
+  "pair_d_mm": 26.50199190189343,
+  "thumb_d_mm": 42.61411121441665
+ },
+ "eval": 56,
+ "gen": 6,
+ "J": 0.51045,
+ "J_obj": 0.51045,
+ "J_cat": 0.39609,
+ "size": 0.9476,
+ "C_any": 61,
+ "C_half": 51,
+ "C_full": 41,
+ "n_obj": 78,
+ "category": {
+  "box": {
+   "mean": 0.7229,
+   "n": 10
+  },
+  "cylinder": {
+   "mean": 0.736,
+   "n": 18
+  },
+  "flat": {
+   "mean": 0.0265,
+   "n": 3
+  },
+  "irregular": {
+   "mean": 0.3907,
+   "n": 24
+  },
+  "long_tool": {
+   "mean": 0.0944,
+   "n": 8
+  },
+  "small": {
+   "mean": 0.0555,
+   "n": 3
+  },
+  "sphere": {
+   "mean": 0.7466,
+   "n": 12
+  }
+ },
+ "n_sim": 4675,
+ "n_error": 0,
+ "cpu_s": 427.4,
+ "valid": true,
+ "reason": "",
+ "rows": [
+  {
+   "object": "a_colored_wood_blocks",
+   "s_o": 0.04174,
+   "hold": 0.0,
+   "n_sim": 90,
+   "n_cand": 72,
+   "n_feasible": 72,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 18
+   },
+   "blocked": {},
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3551,
+     "s": 0.04164,
+     "topk": 0.05204,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_oblique180_w180",
+       "s": 0.05211,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_oblique0_w180",
+       "s": 0.05198,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_side0_w90",
+       "s": 0.0508,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3449,
+     "s": 0.04154,
+     "topk": 0.05192,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s+0_oblique0_w180",
+       "s": 0.05208,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_oblique180_w180",
+       "s": 0.05176,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_oblique0_w0",
+       "s": 0.05175,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3,
+     "s": 0.04209,
+     "topk": 0.05262,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s+0_oblique180_w180",
+       "s": 0.05276,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_oblique90_w180",
+       "s": 0.05247,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_oblique270_w180",
+       "s": 0.05198,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 4.59,
+   "error": ""
+  },
+  {
+   "object": "a_cups",
+   "s_o": 0.81596,
+   "hold": 1.0,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "rot",
+   "reasons": {
+    "rot": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4761,
+     "s": 0.8169,
+     "topk": 0.97425,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.98033,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.96817,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.67442,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2661,
+     "s": 0.7954,
+     "topk": 0.97863,
+     "cov": 0.0625,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.97967,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.97758,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.97725,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2579,
+     "s": 0.83544,
+     "topk": 0.98181,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.98314,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.98047,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.97558,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 7.9,
+   "error": ""
+  },
+  {
+   "object": "a_lego_duplo",
+   "s_o": 0.41561,
+   "hold": 0.684,
+   "n_sim": 38,
+   "n_cand": 48,
+   "n_feasible": 16,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 11,
+    "no_grip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 32
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4674,
+     "s": 0.59002,
+     "topk": 0.73752,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.87128,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.60376,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.05288,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.316,
+     "s": 0.04146,
+     "topk": 0.05183,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.052,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.05166,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.0432,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2167,
+     "s": 0.585,
+     "topk": 0.73125,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.93958,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.52293,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.053,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.78,
+   "error": ""
+  },
+  {
+   "object": "a_marbles",
+   "s_o": 0.68346,
+   "hold": 1.0,
+   "n_sim": 77,
+   "n_cand": 64,
+   "n_feasible": 52,
+   "main_reason": "rot",
+   "reasons": {
+    "rot": 3,
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.374,
+     "s": 0.49386,
+     "topk": 0.53399,
+     "cov": 0.3333,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.98103,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+21_top_w180",
+       "s": 0.08696,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+21_top_w90",
+       "s": 0.07085,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.238,
+     "s": 0.80104,
+     "topk": 0.98568,
+     "cov": 0.0625,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.99019,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.98117,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.96908,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3879,
+     "s": 0.79412,
+     "topk": 0.97182,
+     "cov": 0.0833,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.97878,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.96486,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s-20_top_w0",
+       "s": 0.84328,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 8.77,
+   "error": ""
+  },
+  {
+   "object": "a_toy_airplane",
+   "s_o": 0.09584,
+   "hold": 0.1365,
+   "n_sim": 91,
+   "n_cand": 72,
+   "n_feasible": 72,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 16,
+    "no_grip": 2
+   },
+   "blocked": {},
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3307,
+     "s": 0.04403,
+     "topk": 0.05504,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_side0_w90",
+       "s": 0.05693,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-67_top_w270",
+       "s": 0.05314,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+67_top_w180",
+       "s": 0.0502,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2598,
+     "s": 0.05392,
+     "topk": 0.0674,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s-67_top_w270",
+       "s": 0.08116,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_side0_w90",
+       "s": 0.05364,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+67_top_w0",
+       "s": 0.05252,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.4094,
+     "s": 0.16429,
+     "topk": 0.19495,
+     "cov": 0.0417,
+     "hold": 0.3333,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s-66_top_w90",
+       "s": 0.33833,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+66_top_w0",
+       "s": 0.05156,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_oblique180_w180",
+       "s": 0.04951,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 5.33,
+   "error": ""
+  },
+  {
+   "object": "adjustable_wrench",
+   "s_o": 0.0227,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 10,
+    "slip": 2
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.55,
+     "s": 0.02307,
+     "topk": 0.02884,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.02964,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.02804,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-51_top_w180",
+       "s": 0.02607,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.45,
+     "s": 0.02225,
+     "topk": 0.02781,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+51_top_w270",
+       "s": 0.03665,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.01897,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.01855,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.21,
+   "error": ""
+  },
+  {
+   "object": "apple",
+   "s_o": 0.84893,
+   "hold": 1.0,
+   "n_sim": 42,
+   "n_cand": 32,
+   "n_feasible": 24,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5686,
+     "s": 0.84926,
+     "topk": 0.99908,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99955,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.99861,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.97153,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4314,
+     "s": 0.84849,
+     "topk": 0.99811,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.99914,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.99708,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.98972,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.92,
+   "error": ""
+  },
+  {
+   "object": "b_colored_wood_blocks",
+   "s_o": 0.09585,
+   "hold": 0.1927,
+   "n_sim": 21,
+   "n_cand": 32,
+   "n_feasible": 8,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 10,
+    "rot": 2
+   },
+   "blocked": {
+    "blocked_far_table": 24
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5781,
+     "s": 0.13622,
+     "topk": 0.17027,
+     "cov": 0.0,
+     "hold": 0.3333,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.28844,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.0521,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.05196,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4219,
+     "s": 0.04053,
+     "topk": 0.05067,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.05112,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.05021,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.04927,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 1.17,
+   "error": ""
+  },
+  {
+   "object": "b_cups",
+   "s_o": 0.8294,
+   "hold": 1.0,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.481,
+     "s": 0.84386,
+     "topk": 0.99233,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.99325,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99141,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.98861,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3307,
+     "s": 0.80647,
+     "topk": 0.99246,
+     "cov": 0.0625,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.98492,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.98394,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1883,
+     "s": 0.83274,
+     "topk": 0.97843,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.98203,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.97483,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.9695,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 8.08,
+   "error": ""
+  },
+  {
+   "object": "b_lego_duplo",
+   "s_o": 0.7873,
+   "hold": 1.0,
+   "n_sim": 39,
+   "n_cand": 48,
+   "n_feasible": 12,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 36
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4586,
+     "s": 0.78262,
+     "topk": 0.91578,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.93122,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.90033,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.8952,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3898,
+     "s": 0.79254,
+     "topk": 0.92818,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.96083,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.89553,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.88458,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1515,
+     "s": 0.78794,
+     "topk": 0.92243,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.92742,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.91744,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.89678,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.66,
+   "error": ""
+  },
+  {
+   "object": "b_marbles",
+   "s_o": 0.04056,
+   "hold": 0.0,
+   "n_sim": 20,
+   "n_cand": 32,
+   "n_feasible": 8,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 9,
+    "no_grip": 3
+   },
+   "blocked": {
+    "blocked_far_table": 24
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.525,
+     "s": 0.03997,
+     "topk": 0.04996,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.05073,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.0492,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.03865,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.475,
+     "s": 0.04121,
+     "topk": 0.05151,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.0524,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.05062,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.04918,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 0.79,
+   "error": ""
+  },
+  {
+   "object": "b_toy_airplane",
+   "s_o": 0.55571,
+   "hold": 1.0,
+   "n_sim": 56,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "no_grip": 1,
+    "slip": 4,
+    "rot": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5309,
+     "s": 0.66823,
+     "topk": 0.81446,
+     "cov": 0.0833,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.96447,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-45_top_w270",
+       "s": 0.66444,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.62031,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4691,
+     "s": 0.42834,
+     "topk": 0.52501,
+     "cov": 0.0417,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.9683,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-44_top_w270",
+       "s": 0.08172,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.08157,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 4.68,
+   "error": ""
+  },
+  {
+   "object": "banana",
+   "s_o": 0.7458,
+   "hold": 1.0,
+   "n_sim": 84,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 6
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4765,
+     "s": 0.73817,
+     "topk": 0.90187,
+     "cov": 0.0833,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.93442,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.86933,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-49_top_w270",
+       "s": 0.05411,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3624,
+     "s": 0.76192,
+     "topk": 0.93157,
+     "cov": 0.0833,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.93911,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.92403,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-49_top_w270",
+       "s": 0.05363,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1611,
+     "s": 0.73212,
+     "topk": 0.89432,
+     "cov": 0.0833,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.89472,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.89392,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s-49_top_w270",
+       "s": 0.07134,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 6.4,
+   "error": ""
+  },
+  {
+   "object": "baseball",
+   "s_o": 0.66165,
+   "hold": 0.8645,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 4,
+    "rot": 4
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4066,
+     "s": 0.52958,
+     "topk": 0.66197,
+     "cov": 0.0,
+     "hold": 0.6667,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.66521,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.65874,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.64921,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3588,
+     "s": 0.8222,
+     "topk": 0.96525,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.97675,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.95375,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.38214,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2346,
+     "s": 0.64504,
+     "topk": 0.8063,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.9425,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.6701,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.36399,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 6.0,
+   "error": ""
+  },
+  {
+   "object": "bleach_cleanser",
+   "s_o": 0.82637,
+   "hold": 1.0,
+   "n_sim": 58,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.575,
+     "s": 0.82945,
+     "topk": 0.99515,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99886,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.99144,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-64_top_w270",
+       "s": 0.97783,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.425,
+     "s": 0.82221,
+     "topk": 0.98609,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+64_top_w90",
+       "s": 0.99119,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+64_top_w270",
+       "s": 0.981,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.67845,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.21,
+   "error": ""
+  },
+  {
+   "object": "bowl",
+   "s_o": 0.05,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 12
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.615,
+     "s": 0.04181,
+     "topk": 0.05226,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_oblique0_w0",
+       "s": 0.05248,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_oblique270_w0",
+       "s": 0.05204,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_oblique180_w0",
+       "s": 0.0519,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.385,
+     "s": 0.06309,
+     "topk": 0.07887,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.085,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+40_top_w270",
+       "s": 0.07273,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.05811,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 3.0,
+   "error": ""
+  },
+  {
+   "object": "c_cups",
+   "s_o": 0.83983,
+   "hold": 1.0,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4004,
+     "s": 0.847,
+     "topk": 0.99625,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.9925,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.98345,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3889,
+     "s": 0.84104,
+     "topk": 0.9888,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.97761,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.97747,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2107,
+     "s": 0.82398,
+     "topk": 0.96747,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.97161,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.96333,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.66714,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 8.27,
+   "error": ""
+  },
+  {
+   "object": "c_lego_duplo",
+   "s_o": 0.57409,
+   "hold": 0.8311,
+   "n_sim": 37,
+   "n_cand": 48,
+   "n_feasible": 12,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 8,
+    "rot": 1
+   },
+   "blocked": {
+    "blocked_far_table": 36
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5067,
+     "s": 0.37897,
+     "topk": 0.47371,
+     "cov": 0.0,
+     "hold": 0.6667,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.61735,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.33007,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.0655,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2555,
+     "s": 0.76951,
+     "topk": 0.93064,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.9402,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.92108,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.29083,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2379,
+     "s": 0.77983,
+     "topk": 0.94354,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.94361,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.94347,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.05282,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 4.18,
+   "error": ""
+  },
+  {
+   "object": "c_toy_airplane",
+   "s_o": 0.3686,
+   "hold": 0.6667,
+   "n_sim": 23,
+   "n_cand": 32,
+   "n_feasible": 8,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 8,
+    "no_grip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 24
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5357,
+     "s": 0.27338,
+     "topk": 0.34173,
+     "cov": 0.0,
+     "hold": 0.6667,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.63178,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.05167,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.04701,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4643,
+     "s": 0.47847,
+     "topk": 0.59809,
+     "cov": 0.0,
+     "hold": 0.6667,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.60889,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.58729,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.05192,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 1.96,
+   "error": ""
+  },
+  {
+   "object": "chain",
+   "s_o": 0.01462,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 11,
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.51,
+     "s": 0.01306,
+     "topk": 0.01632,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s-79_top_w180",
+       "s": 0.01836,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+79_top_w0",
+       "s": 0.01429,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.01354,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.49,
+     "s": 0.01625,
+     "topk": 0.02031,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+79_top_w90",
+       "s": 0.02683,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-79_top_w180",
+       "s": 0.0138,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+79_top_w270",
+       "s": 0.00791,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.4,
+   "error": ""
+  },
+  {
+   "object": "cracker_box",
+   "s_o": 0.12979,
+   "hold": 0.1273,
+   "n_sim": 85,
+   "n_cand": 72,
+   "n_feasible": 64,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 11,
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4545,
+     "s": 0.02024,
+     "topk": 0.02529,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+55_top_w180",
+       "s": 0.02578,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+55_top_w90",
+       "s": 0.02481,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+55_top_w0",
+       "s": 0.01722,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4182,
+     "s": 0.0251,
+     "topk": 0.03138,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_oblique90_w180",
+       "s": 0.04567,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+55_top_w90",
+       "s": 0.01709,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-55_top_w90",
+       "s": 0.00967,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1273,
+     "s": 0.86502,
+     "topk": 0.99795,
+     "cov": 0.3333,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.99589,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_side180_w90",
+       "s": 0.97933,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.02,
+   "error": ""
+  },
+  {
+   "object": "d_cups",
+   "s_o": 0.82251,
+   "hold": 1.0,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3698,
+     "s": 0.85,
+     "topk": 1.0,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99814,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3272,
+     "s": 0.81227,
+     "topk": 0.99971,
+     "cov": 0.0625,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.99942,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.93303,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.303,
+     "s": 0.8,
+     "topk": 1.0,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.99705,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 8.39,
+   "error": ""
+  },
+  {
+   "object": "d_lego_duplo",
+   "s_o": 0.77926,
+   "hold": 1.0,
+   "n_sim": 43,
+   "n_cand": 48,
+   "n_feasible": 16,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 32
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3306,
+     "s": 0.7878,
+     "topk": 0.92225,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.92389,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.92061,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.91241,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2903,
+     "s": 0.78723,
+     "topk": 0.95279,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.95422,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.95136,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.92889,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.379,
+     "s": 0.76571,
+     "topk": 0.92589,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.94661,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.90517,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.89989,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.26,
+   "error": ""
+  },
+  {
+   "object": "d_toy_airplane",
+   "s_o": 0.04017,
+   "hold": 0.0,
+   "n_sim": 28,
+   "n_cand": 32,
+   "n_feasible": 16,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 12
+   },
+   "blocked": {
+    "blocked_far_table": 16
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5417,
+     "s": 0.03985,
+     "topk": 0.04981,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.05101,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.04861,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.04509,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4583,
+     "s": 0.04054,
+     "topk": 0.05068,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.05102,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.05034,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.04676,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 1.21,
+   "error": ""
+  },
+  {
+   "object": "dice",
+   "s_o": 0.03023,
+   "hold": 0.0,
+   "n_sim": 30,
+   "n_cand": 48,
+   "n_feasible": 12,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 15,
+    "slip": 3
+   },
+   "blocked": {
+    "blocked_far_table": 36
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.406,
+     "s": 0.02933,
+     "topk": 0.03667,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.039,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.03433,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.03388,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2707,
+     "s": 0.02647,
+     "topk": 0.03309,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.03342,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.03276,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.02774,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3233,
+     "s": 0.03449,
+     "topk": 0.04311,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.04823,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.03799,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.03722,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 1.19,
+   "error": ""
+  },
+  {
+   "object": "e_cups",
+   "s_o": 0.83708,
+   "hold": 1.0,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4235,
+     "s": 0.85,
+     "topk": 1.0,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3727,
+     "s": 0.85,
+     "topk": 1.0,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2038,
+     "s": 0.78658,
+     "topk": 0.93634,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.93828,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.93441,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.62221,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 8.62,
+   "error": ""
+  },
+  {
+   "object": "e_lego_duplo",
+   "s_o": 0.7797,
+   "hold": 1.0,
+   "n_sim": 86,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 2
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.284,
+     "s": 0.76755,
+     "topk": 0.9386,
+     "cov": 0.0833,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.95875,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+24_top_w90",
+       "s": 0.91845,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-24_top_w90",
+       "s": 0.07795,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2654,
+     "s": 0.79914,
+     "topk": 0.96768,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.97575,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.95961,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.94839,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.4506,
+     "s": 0.7759,
+     "topk": 0.91779,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.92608,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.9095,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.904,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 7.55,
+   "error": ""
+  },
+  {
+   "object": "e_toy_airplane",
+   "s_o": 0.03958,
+   "hold": 0.0,
+   "n_sim": 24,
+   "n_cand": 32,
+   "n_feasible": 12,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 11,
+    "no_grip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 20
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5806,
+     "s": 0.04089,
+     "topk": 0.05111,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.05127,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.05095,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.04299,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4194,
+     "s": 0.03777,
+     "topk": 0.04722,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.05094,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.04349,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.04119,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 1.08,
+   "error": ""
+  },
+  {
+   "object": "extra_large_clamp",
+   "s_o": 0.22164,
+   "hold": 0.5075,
+   "n_sim": 54,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 9,
+    "pushed": 2
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5226,
+     "s": 0.27116,
+     "topk": 0.32854,
+     "cov": 0.0417,
+     "hold": 0.6667,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.60558,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.05149,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_oblique180_w0",
+       "s": 0.04963,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4774,
+     "s": 0.16743,
+     "topk": 0.20929,
+     "cov": 0.0,
+     "hold": 0.3333,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.35062,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+51_top_w270",
+       "s": 0.06796,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+51_top_w90",
+       "s": 0.06636,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 3.37,
+   "error": ""
+  },
+  {
+   "object": "f_cups",
+   "s_o": 0.84903,
+   "hold": 1.0,
+   "n_sim": 91,
+   "n_cand": 72,
+   "n_feasible": 64,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4051,
+     "s": 0.83265,
+     "topk": 0.96789,
+     "cov": 0.2917,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99184,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+24_top_w90",
+       "s": 0.94394,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+24_top_w0",
+       "s": 0.92478,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4051,
+     "s": 0.85574,
+     "topk": 0.97593,
+     "cov": 0.375,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.99786,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.954,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.67762,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1897,
+     "s": 0.86968,
+     "topk": 0.98293,
+     "cov": 0.4167,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s+0_side180_w90",
+       "s": 0.99278,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_side90_w90",
+       "s": 0.97308,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s-24_top_w180",
+       "s": 0.89222,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 10.72,
+   "error": ""
+  },
+  {
+   "object": "f_lego_duplo",
+   "s_o": 0.77405,
+   "hold": 1.0,
+   "n_sim": 39,
+   "n_cand": 48,
+   "n_feasible": 12,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 36
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4442,
+     "s": 0.74502,
+     "topk": 0.91565,
+     "cov": 0.0625,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.97139,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.85992,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.85419,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4336,
+     "s": 0.80104,
+     "topk": 0.93881,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.99272,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.88489,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.87181,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1222,
+     "s": 0.78378,
+     "topk": 0.91722,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.9195,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.91494,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.89406,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.48,
+   "error": ""
+  },
+  {
+   "object": "flat_screwdriver",
+   "s_o": 0.16923,
+   "hold": 0.3426,
+   "n_sim": 53,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 9,
+    "no_grip": 2
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5139,
+     "s": 0.282,
+     "topk": 0.3525,
+     "cov": 0.0,
+     "hold": 0.6667,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+54_top_w0",
+       "s": 0.65159,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+54_top_w90",
+       "s": 0.0534,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+54_top_w270",
+       "s": 0.05122,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4861,
+     "s": 0.05003,
+     "topk": 0.05211,
+     "cov": 0.0417,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-54_top_w180",
+       "s": 0.05246,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+54_top_w0",
+       "s": 0.05177,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+54_top_w270",
+       "s": 0.05119,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.59,
+   "error": ""
+  },
+  {
+   "object": "foam_brick",
+   "s_o": 0.84549,
+   "hold": 1.0,
+   "n_sim": 42,
+   "n_cand": 32,
+   "n_feasible": 24,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5816,
+     "s": 0.84394,
+     "topk": 0.99242,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99267,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.99217,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.97494,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4184,
+     "s": 0.84766,
+     "topk": 0.99707,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.99733,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.99681,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.98208,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.43,
+   "error": ""
+  },
+  {
+   "object": "fork",
+   "s_o": 0.02857,
+   "hold": 0.0,
+   "n_sim": 78,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 15,
+    "slip": 3
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4451,
+     "s": 0.02785,
+     "topk": 0.03481,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+49_top_w90",
+       "s": 0.03671,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+49_top_w0",
+       "s": 0.03291,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+49_top_w270",
+       "s": 0.03136,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3815,
+     "s": 0.02855,
+     "topk": 0.03568,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-49_top_w270",
+       "s": 0.0401,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+49_top_w90",
+       "s": 0.03127,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-49_top_w180",
+       "s": 0.0303,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1734,
+     "s": 0.03047,
+     "topk": 0.03809,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+49_top_w90",
+       "s": 0.04075,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s-49_top_w90",
+       "s": 0.03542,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+49_top_w270",
+       "s": 0.02247,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 3.1,
+   "error": ""
+  },
+  {
+   "object": "g_cups",
+   "s_o": 0.81016,
+   "hold": 1.0,
+   "n_sim": 91,
+   "n_cand": 72,
+   "n_feasible": 64,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 2
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5518,
+     "s": 0.83613,
+     "topk": 0.99308,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99686,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.9893,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+25_top_w90",
+       "s": 0.97922,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3246,
+     "s": 0.74158,
+     "topk": 0.82281,
+     "cov": 0.4167,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.96608,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.67953,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.66842,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1237,
+     "s": 0.87427,
+     "topk": 0.99909,
+     "cov": 0.375,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.99817,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.97667,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 11.91,
+   "error": ""
+  },
+  {
+   "object": "g_lego_duplo",
+   "s_o": 0.04086,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 12
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.6683,
+     "s": 0.04081,
+     "topk": 0.05101,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+76_top_w90",
+       "s": 0.05116,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+76_top_w270",
+       "s": 0.05086,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.03754,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3317,
+     "s": 0.04098,
+     "topk": 0.05122,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.05125,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.05119,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-76_top_w270",
+       "s": 0.05115,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.39,
+   "error": ""
+  },
+  {
+   "object": "gelatin_box",
+   "s_o": 0.78332,
+   "hold": 1.0,
+   "n_sim": 87,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1,
+    "rot": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4348,
+     "s": 0.80667,
+     "topk": 0.95626,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.95916,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.95336,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.93733,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4293,
+     "s": 0.76871,
+     "topk": 0.90881,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.96256,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-23_top_w270",
+       "s": 0.85506,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.6536,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1359,
+     "s": 0.75475,
+     "topk": 0.89136,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.92286,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.85986,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+23_top_w0",
+       "s": 0.61862,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 7.97,
+   "error": ""
+  },
+  {
+   "object": "golf_ball",
+   "s_o": 0.26854,
+   "hold": 0.3448,
+   "n_sim": 22,
+   "n_cand": 32,
+   "n_feasible": 8,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 9,
+    "no_grip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 24
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5172,
+     "s": 0.47884,
+     "topk": 0.56729,
+     "cov": 0.125,
+     "hold": 0.6667,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.5727,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.56189,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.03453,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4828,
+     "s": 0.04323,
+     "topk": 0.05404,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.05582,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.05226,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.05093,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 1.46,
+   "error": ""
+  },
+  {
+   "object": "h_cups",
+   "s_o": 0.82133,
+   "hold": 1.0,
+   "n_sim": 90,
+   "n_cand": 72,
+   "n_feasible": 68,
+   "main_reason": "no_entry",
+   "reasons": {
+    "no_entry": 4,
+    "no_grip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 4
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4606,
+     "s": 0.74645,
+     "topk": 0.83932,
+     "cov": 0.375,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_side270_w90",
+       "s": 0.67863,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_side0_w90",
+       "s": 0.33333,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 1,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3531,
+     "s": 0.89948,
+     "topk": 0.98893,
+     "cov": 0.5417,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s-24_top_w270",
+       "s": 0.98958,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.98828,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_side0_w90",
+       "s": 0.0,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 0,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1863,
+     "s": 0.85833,
+     "topk": 1.0,
+     "cov": 0.2917,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 10.69,
+   "error": ""
+  },
+  {
+   "object": "hammer",
+   "s_o": 0.04587,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 11,
+    "no_grip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5479,
+     "s": 0.05107,
+     "topk": 0.06384,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.07009,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.05759,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-83_top_w90",
+       "s": 0.05377,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4521,
+     "s": 0.03956,
+     "topk": 0.04945,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-83_top_w270",
+       "s": 0.05328,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+83_top_w90",
+       "s": 0.04562,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-83_top_w90",
+       "s": 0.03859,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.44,
+   "error": ""
+  },
+  {
+   "object": "i_cups",
+   "s_o": 0.88267,
+   "hold": 1.0,
+   "n_sim": 94,
+   "n_cand": 72,
+   "n_feasible": 68,
+   "main_reason": "slip",
+   "reasons": {
+    "no_entry": 1,
+    "slip": 2
+   },
+   "blocked": {
+    "blocked_far_table": 4
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.348,
+     "s": 0.88535,
+     "topk": 0.98169,
+     "cov": 0.5,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.9843,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-22_top_w180",
+       "s": 0.97908,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_side90_w90",
+       "s": 0.66667,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3016,
+     "s": 0.89167,
+     "topk": 1.0,
+     "cov": 0.4583,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s+24_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_side180_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3504,
+     "s": 0.87227,
+     "topk": 0.99659,
+     "cov": 0.375,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.99317,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+24_top_w0",
+       "s": 0.31683,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 12.45,
+   "error": ""
+  },
+  {
+   "object": "j_cups",
+   "s_o": 0.87803,
+   "hold": 1.0,
+   "n_sim": 94,
+   "n_cand": 72,
+   "n_feasible": 68,
+   "main_reason": "no_entry",
+   "reasons": {
+    "no_entry": 1
+   },
+   "blocked": {
+    "blocked_far_table": 4
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3317,
+     "s": 0.88333,
+     "topk": 1.0,
+     "cov": 0.4167,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_side0_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+26_top_w270",
+       "s": 0.96536,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.308,
+     "s": 0.88562,
+     "topk": 0.99245,
+     "cov": 0.4583,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s-26_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+26_top_w270",
+       "s": 0.98489,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_side180_w90",
+       "s": 0.66667,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3603,
+     "s": 0.86667,
+     "topk": 1.0,
+     "cov": 0.3333,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 13.47,
+   "error": ""
+  },
+  {
+   "object": "knife",
+   "s_o": 0.02668,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 11,
+    "pushed": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5484,
+     "s": 0.02256,
+     "topk": 0.02821,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+53_top_w270",
+       "s": 0.02849,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-53_top_w90",
+       "s": 0.02792,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-53_top_w270",
+       "s": 0.02415,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4516,
+     "s": 0.03169,
+     "topk": 0.03961,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+53_top_w90",
+       "s": 0.04194,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+53_top_w0",
+       "s": 0.03728,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+53_top_w270",
+       "s": 0.02568,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 1.99,
+   "error": ""
+  },
+  {
+   "object": "large_clamp",
+   "s_o": 0.54761,
+   "hold": 0.8429,
+   "n_sim": 56,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 5
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5288,
+     "s": 0.76796,
+     "topk": 0.92871,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s-41_top_w0",
+       "s": 0.96583,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.89158,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-41_top_w90",
+       "s": 0.84844,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4712,
+     "s": 0.30032,
+     "topk": 0.36498,
+     "cov": 0.0417,
+     "hold": 0.6667,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.64372,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+41_top_w90",
+       "s": 0.08624,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+41_top_w270",
+       "s": 0.08258,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 4.79,
+   "error": ""
+  },
+  {
+   "object": "large_marker",
+   "s_o": 0.08422,
+   "hold": 0.1543,
+   "n_sim": 53,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "no_grip": 5,
+    "slip": 7
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.537,
+     "s": 0.03701,
+     "topk": 0.04627,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.05084,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.04169,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.03608,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.463,
+     "s": 0.13897,
+     "topk": 0.17372,
+     "cov": 0.0,
+     "hold": 0.3333,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-30_top_w180",
+       "s": 0.29668,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.05075,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+30_top_w90",
+       "s": 0.0472,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.16,
+   "error": ""
+  },
+  {
+   "object": "lemon",
+   "s_o": 0.75744,
+   "hold": 1.0,
+   "n_sim": 50,
+   "n_cand": 48,
+   "n_feasible": 24,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 2,
+    "rot": 1,
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 24
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5043,
+     "s": 0.81117,
+     "topk": 0.96708,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.97667,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.9575,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.06452,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3451,
+     "s": 0.65067,
+     "topk": 0.81333,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.96692,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.65975,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.65463,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1506,
+     "s": 0.82218,
+     "topk": 0.96522,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.96767,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.96278,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.92475,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.84,
+   "error": ""
+  },
+  {
+   "object": "master_chef_can",
+   "s_o": 0.84396,
+   "hold": 1.0,
+   "n_sim": 65,
+   "n_cand": 48,
+   "n_feasible": 48,
+   "main_reason": "no_entry",
+   "reasons": {
+    "no_entry": 1
+   },
+   "blocked": {},
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5111,
+     "s": 0.85321,
+     "topk": 0.98318,
+     "cov": 0.3333,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+36_top_w270",
+       "s": 0.96636,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_side180_w90",
+       "s": 0.58233,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4889,
+     "s": 0.83429,
+     "topk": 0.99078,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-36_top_w270",
+       "s": 0.98156,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.97658,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 7.22,
+   "error": ""
+  },
+  {
+   "object": "medium_clamp",
+   "s_o": 0.49347,
+   "hold": 0.8263,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 6,
+    "rot": 1,
+    "pushed": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5211,
+     "s": 0.39705,
+     "topk": 0.47548,
+     "cov": 0.0833,
+     "hold": 0.6667,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.62512,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.32585,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.04956,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4789,
+     "s": 0.59839,
+     "topk": 0.73757,
+     "cov": 0.0417,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 16,
+     "grasps": [
+      {
+       "label": "P1_s+21_top_w180",
+       "s": 0.90803,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+21_top_w0",
+       "s": 0.56712,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+21_top_w270",
+       "s": 0.04922,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 3.38,
+   "error": ""
+  },
+  {
+   "object": "mini_soccer_ball",
+   "s_o": 0.80855,
+   "hold": 1.0,
+   "n_sim": 97,
+   "n_cand": 72,
+   "n_feasible": 72,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 3,
+    "no_entry": 1
+   },
+   "blocked": {},
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4,
+     "s": 0.83331,
+     "topk": 0.93747,
+     "cov": 0.4167,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_side180_w90",
+       "s": 0.94189,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_side270_w90",
+       "s": 0.93305,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_side0_w90",
+       "s": 0.85177,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3833,
+     "s": 0.85216,
+     "topk": 0.9402,
+     "cov": 0.5,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s+0_oblique270_w0",
+       "s": 0.9785,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_side0_w90",
+       "s": 0.90189,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_side180_w90",
+       "s": 0.04818,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2167,
+     "s": 0.68572,
+     "topk": 0.78424,
+     "cov": 0.2917,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s+0_side180_w90",
+       "s": 0.96289,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_side0_w90",
+       "s": 0.60558,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 2,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.60366,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 9.58,
+   "error": ""
+  },
+  {
+   "object": "mug",
+   "s_o": 0.76249,
+   "hold": 1.0,
+   "n_sim": 89,
+   "n_cand": 72,
+   "n_feasible": 68,
+   "main_reason": "no_entry",
+   "reasons": {
+    "slip": 3,
+    "no_entry": 4
+   },
+   "blocked": {
+    "blocked_far_table": 4
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5918,
+     "s": 0.6736,
+     "topk": 0.74825,
+     "cov": 0.375,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s-29_top_w270",
+       "s": 0.89633,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.60017,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+29_top_w270",
+       "s": 0.3466,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2347,
+     "s": 0.88952,
+     "topk": 0.99732,
+     "cov": 0.4583,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.99464,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_side180_w90",
+       "s": 0.0,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 0,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1735,
+     "s": 0.89387,
+     "topk": 0.99233,
+     "cov": 0.5,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.99928,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s-28_top_w90",
+       "s": 0.98539,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_side0_w90",
+       "s": 0.0,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 0,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 10.51,
+   "error": ""
+  },
+  {
+   "object": "mustard_bottle",
+   "s_o": 0.82118,
+   "hold": 1.0,
+   "n_sim": 58,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5341,
+     "s": 0.82445,
+     "topk": 0.98889,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.99111,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.98667,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+48_top_w270",
+       "s": 0.97983,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4659,
+     "s": 0.81745,
+     "topk": 0.98014,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.98039,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-48_top_w90",
+       "s": 0.97989,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.97792,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.07,
+   "error": ""
+  },
+  {
+   "object": "nine_hole_peg_test",
+   "s_o": 0.03595,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 10,
+    "no_grip": 2
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5581,
+     "s": 0.03168,
+     "topk": 0.0396,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+44_top_w270",
+       "s": 0.0441,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.03509,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_oblique270_w0",
+       "s": 0.02082,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4419,
+     "s": 0.04136,
+     "topk": 0.0517,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+44_top_w270",
+       "s": 0.05248,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.05092,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.04337,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.4,
+   "error": ""
+  },
+  {
+   "object": "orange",
+   "s_o": 0.82041,
+   "hold": 1.0,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4239,
+     "s": 0.82914,
+     "topk": 0.97392,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99241,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.95544,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.66956,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.2517,
+     "s": 0.77728,
+     "topk": 0.97159,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.98511,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.95808,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.94531,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3244,
+     "s": 0.84247,
+     "topk": 0.99059,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.99767,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.9835,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.94242,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 7.79,
+   "error": ""
+  },
+  {
+   "object": "padlock",
+   "s_o": 0.62653,
+   "hold": 0.8708,
+   "n_sim": 53,
+   "n_cand": 48,
+   "n_feasible": 28,
+   "main_reason": "slip",
+   "reasons": {
+    "no_grip": 3,
+    "slip": 4,
+    "rot": 2
+   },
+   "blocked": {
+    "blocked_far_table": 20
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3876,
+     "s": 0.52635,
+     "topk": 0.61106,
+     "cov": 0.1875,
+     "hold": 0.6667,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.64443,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.57769,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.03303,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3652,
+     "s": 0.61148,
+     "topk": 0.71747,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.86008,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.57487,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.04899,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2472,
+     "s": 0.80587,
+     "topk": 0.96046,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.96517,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.95575,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.29738,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 4.85,
+   "error": ""
+  },
+  {
+   "object": "peach",
+   "s_o": 0.79608,
+   "hold": 1.0,
+   "n_sim": 59,
+   "n_cand": 48,
+   "n_feasible": 32,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 16
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4867,
+     "s": 0.81519,
+     "topk": 0.95649,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.96103,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.95195,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.94553,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3407,
+     "s": 0.77547,
+     "topk": 0.96933,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.97025,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.96842,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.66208,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1727,
+     "s": 0.78286,
+     "topk": 0.96296,
+     "cov": 0.0625,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.97758,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.94833,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.946,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 7.64,
+   "error": ""
+  },
+  {
+   "object": "pear",
+   "s_o": 0.75217,
+   "hold": 1.0,
+   "n_sim": 86,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "slip",
+   "reasons": {
+    "no_grip": 1,
+    "slip": 2,
+    "rot": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.444,
+     "s": 0.74941,
+     "topk": 0.90551,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s-25_top_w180",
+       "s": 0.9065,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-25_top_w270",
+       "s": 0.90453,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+25_top_w270",
+       "s": 0.29622,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4036,
+     "s": 0.73957,
+     "topk": 0.8828,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.90644,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+24_top_w270",
+       "s": 0.85916,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+24_top_w90",
+       "s": 0.07354,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1524,
+     "s": 0.79358,
+     "topk": 0.9503,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.98108,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s-24_top_w180",
+       "s": 0.91953,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.8925,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 8.57,
+   "error": ""
+  },
+  {
+   "object": "phillips_screwdriver",
+   "s_o": 0.28365,
+   "hold": 0.6667,
+   "n_sim": 54,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 6,
+    "no_grip": 3,
+    "pushed": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5823,
+     "s": 0.28785,
+     "topk": 0.3494,
+     "cov": 0.0417,
+     "hold": 0.6667,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+54_top_w0",
+       "s": 0.64497,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+54_top_w270",
+       "s": 0.05382,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+54_top_w90",
+       "s": 0.04202,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4177,
+     "s": 0.2778,
+     "topk": 0.33683,
+     "cov": 0.0417,
+     "hold": 0.6667,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-54_top_w180",
+       "s": 0.64064,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-54_top_w0",
+       "s": 0.03302,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.01643,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.81,
+   "error": ""
+  },
+  {
+   "object": "pitcher_base",
+   "s_o": 0.04962,
+   "hold": 0.0,
+   "n_sim": 90,
+   "n_cand": 72,
+   "n_feasible": 72,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 18
+   },
+   "blocked": {},
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.478,
+     "s": 0.0526,
+     "topk": 0.06575,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_oblique90_w180",
+       "s": 0.06636,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-62_top_w90",
+       "s": 0.06514,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-62_top_w270",
+       "s": 0.06147,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3476,
+     "s": 0.04479,
+     "topk": 0.05599,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s+61_top_w270",
+       "s": 0.05999,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-61_top_w90",
+       "s": 0.05199,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-61_top_w270",
+       "s": 0.05167,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1744,
+     "s": 0.0511,
+     "topk": 0.06387,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s+61_top_w90",
+       "s": 0.06606,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+61_top_w270",
+       "s": 0.06168,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.05315,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 5.26,
+   "error": ""
+  },
+  {
+   "object": "plate",
+   "s_o": 0.02326,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 10,
+    "pushed": 1,
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.565,
+     "s": 0.021,
+     "topk": 0.02625,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s-65_top_w180",
+       "s": 0.02667,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+65_top_w0",
+       "s": 0.02583,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+65_top_w180",
+       "s": 0.01161,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.435,
+     "s": 0.0262,
+     "topk": 0.03275,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-65_top_w90",
+       "s": 0.03424,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+65_top_w270",
+       "s": 0.03127,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+65_top_w90",
+       "s": 0.01217,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.27,
+   "error": ""
+  },
+  {
+   "object": "plum",
+   "s_o": 0.79911,
+   "hold": 1.0,
+   "n_sim": 51,
+   "n_cand": 48,
+   "n_feasible": 24,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 1,
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 24
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3839,
+     "s": 0.78504,
+     "topk": 0.9813,
+     "cov": 0.0,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.99444,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.96817,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.63467,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.271,
+     "s": 0.8037,
+     "topk": 0.94212,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.94258,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.94167,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.66156,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3451,
+     "s": 0.81115,
+     "topk": 0.95144,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.95845,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.94442,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.90544,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.7,
+   "error": ""
+  },
+  {
+   "object": "potted_meat_can",
+   "s_o": 0.23974,
+   "hold": 0.3183,
+   "n_sim": 82,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 12
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4516,
+     "s": 0.17184,
+     "topk": 0.2148,
+     "cov": 0.0,
+     "hold": 0.3333,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.36378,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.06582,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.05273,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3806,
+     "s": 0.05094,
+     "topk": 0.06368,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.06656,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-32_top_w270",
+       "s": 0.0608,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.05322,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1677,
+     "s": 0.85096,
+     "topk": 0.99078,
+     "cov": 0.2917,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.98156,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.98105,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.5,
+   "error": ""
+  },
+  {
+   "object": "power_drill",
+   "s_o": 0.4518,
+   "hold": 0.8139,
+   "n_sim": 56,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 7,
+    "rot": 2
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5584,
+     "s": 0.39831,
+     "topk": 0.49789,
+     "cov": 0.0,
+     "hold": 0.6667,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.65544,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.34033,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-49_top_w90",
+       "s": 0.05132,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4416,
+     "s": 0.51943,
+     "topk": 0.63887,
+     "cov": 0.0417,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.90261,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.37514,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-49_top_w90",
+       "s": 0.06118,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 4.22,
+   "error": ""
+  },
+  {
+   "object": "pudding_box",
+   "s_o": 0.8535,
+   "hold": 1.0,
+   "n_sim": 58,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5181,
+     "s": 0.8495,
+     "topk": 0.99938,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.99875,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.65199,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4819,
+     "s": 0.85781,
+     "topk": 0.99934,
+     "cov": 0.2917,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.99869,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+30_top_w270",
+       "s": 0.98303,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.94,
+   "error": ""
+  },
+  {
+   "object": "racquetball",
+   "s_o": 0.80197,
+   "hold": 1.0,
+   "n_sim": 34,
+   "n_cand": 32,
+   "n_feasible": 16,
+   "main_reason": "rot",
+   "reasons": {
+    "rot": 1
+   },
+   "blocked": {
+    "blocked_far_table": 16
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5143,
+     "s": 0.80989,
+     "topk": 0.96548,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.98703,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.94394,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.67556,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4857,
+     "s": 0.79359,
+     "topk": 0.92949,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.94264,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.91633,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.91397,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 3.6,
+   "error": ""
+  },
+  {
+   "object": "rubiks_cube",
+   "s_o": 0.79001,
+   "hold": 1.0,
+   "n_sim": 42,
+   "n_cand": 32,
+   "n_feasible": 24,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5185,
+     "s": 0.74708,
+     "topk": 0.91823,
+     "cov": 0.0625,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.91989,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.91656,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.91558,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4815,
+     "s": 0.83625,
+     "topk": 0.98281,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.98308,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.98255,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.98239,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.11,
+   "error": ""
+  },
+  {
+   "object": "scissors",
+   "s_o": 0.04152,
+   "hold": 0.0,
+   "n_sim": 52,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 12
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.515,
+     "s": 0.04177,
+     "topk": 0.05221,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s-51_top_w270",
+       "s": 0.05226,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-51_top_w90",
+       "s": 0.05216,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-51_top_w180",
+       "s": 0.0517,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.485,
+     "s": 0.04126,
+     "topk": 0.05157,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-51_top_w90",
+       "s": 0.05191,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-51_top_w180",
+       "s": 0.05124,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-51_top_w270",
+       "s": 0.05096,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.52,
+   "error": ""
+  },
+  {
+   "object": "skillet_lid",
+   "s_o": 0.31249,
+   "hold": 0.478,
+   "n_sim": 59,
+   "n_cand": 48,
+   "n_feasible": 44,
+   "main_reason": "slip",
+   "reasons": {
+    "no_grip": 2,
+    "slip": 5,
+    "pushed": 1
+   },
+   "blocked": {
+    "blocked_far_table": 4
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.522,
+     "s": 0.0357,
+     "topk": 0.04463,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_oblique90_w180",
+       "s": 0.04848,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-67_top_w180",
+       "s": 0.04078,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_side180_w90",
+       "s": 0.02282,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.478,
+     "s": 0.61474,
+     "topk": 0.73717,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.87592,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.59842,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+67_top_w0",
+       "s": 0.59054,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 3.66,
+   "error": ""
+  },
+  {
+   "object": "softball",
+   "s_o": 0.87074,
+   "hold": 1.0,
+   "n_sim": 87,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 2
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.342,
+     "s": 0.87368,
+     "topk": 0.99835,
+     "cov": 0.375,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.99933,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.99736,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.67303,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3293,
+     "s": 0.88333,
+     "topk": 1.0,
+     "cov": 0.4167,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.3287,
+     "s": 0.85505,
+     "topk": 0.9959,
+     "cov": 0.2917,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.9918,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.67954,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 9.23,
+   "error": ""
+  },
+  {
+   "object": "spatula",
+   "s_o": 0.10307,
+   "hold": 0.1785,
+   "n_sim": 53,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 10,
+    "no_grip": 1,
+    "pushed": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5355,
+     "s": 0.1602,
+     "topk": 0.20025,
+     "cov": 0.0,
+     "hold": 0.3333,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s-78_top_w180",
+       "s": 0.34266,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-78_top_w90",
+       "s": 0.05784,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-78_top_w270",
+       "s": 0.05371,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4645,
+     "s": 0.0372,
+     "topk": 0.04651,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-77_top_w270",
+       "s": 0.04757,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-77_top_w90",
+       "s": 0.04544,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+77_top_w0",
+       "s": 0.03593,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.75,
+   "error": ""
+  },
+  {
+   "object": "sponge",
+   "s_o": 0.11284,
+   "hold": 0.1933,
+   "n_sim": 53,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 12
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.58,
+     "s": 0.15422,
+     "topk": 0.19278,
+     "cov": 0.0,
+     "hold": 0.3333,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.31691,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 3,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-28_top_w90",
+       "s": 0.06865,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.06623,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.42,
+     "s": 0.05569,
+     "topk": 0.06961,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.08063,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+28_top_w270",
+       "s": 0.0586,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s-28_top_w90",
+       "s": 0.05568,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 2.75,
+   "error": ""
+  },
+  {
+   "object": "spoon",
+   "s_o": 0.03738,
+   "hold": 0.0,
+   "n_sim": 78,
+   "n_cand": 72,
+   "n_feasible": 60,
+   "main_reason": "no_grip",
+   "reasons": {
+    "no_grip": 12,
+    "slip": 6
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.3667,
+     "s": 0.03423,
+     "topk": 0.04279,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+49_top_w0",
+       "s": 0.04486,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s-49_top_w270",
+       "s": 0.04071,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P0_s+49_top_w270",
+       "s": 0.03712,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.35,
+     "s": 0.0343,
+     "topk": 0.04287,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-49_top_w180",
+       "s": 0.05063,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+49_top_w90",
+       "s": 0.03511,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P1_s+49_top_w270",
+       "s": 0.03245,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.2833,
+     "s": 0.04528,
+     "topk": 0.05659,
+     "cov": 0.0,
+     "hold": 0.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+49_top_w0",
+       "s": 0.06878,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s-49_top_w180",
+       "s": 0.04441,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      },
+      {
+       "label": "P2_s-49_top_w270",
+       "s": 0.03959,
+       "succ": 0,
+       "n_tr": 2,
+       "hold": 0.0,
+       "n_sim": 2,
+       "nominal": 0
+      }
+     ]
+    }
+   ],
+   "t": 3.24,
+   "error": ""
+  },
+  {
+   "object": "strawberry",
+   "s_o": 0.77831,
+   "hold": 1.0,
+   "n_sim": 30,
+   "n_cand": 32,
+   "n_feasible": 12,
+   "main_reason": "rot",
+   "reasons": {
+    "rot": 1
+   },
+   "blocked": {
+    "blocked_far_table": 20
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5312,
+     "s": 0.76994,
+     "topk": 0.91556,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 4,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.91667,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.91444,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.60674,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4688,
+     "s": 0.7878,
+     "topk": 0.93787,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 8,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.96205,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.91369,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.89192,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 3.84,
+   "error": ""
+  },
+  {
+   "object": "sugar_box",
+   "s_o": 0.85,
+   "hold": 1.0,
+   "n_sim": 58,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5466,
+     "s": 0.85,
+     "topk": 1.0,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-44_top_w90",
+       "s": 0.98756,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4534,
+     "s": 0.85,
+     "topk": 1.0,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 1.0,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-44_top_w270",
+       "s": 0.9885,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.75,
+   "error": ""
+  },
+  {
+   "object": "tennis_ball",
+   "s_o": 0.82138,
+   "hold": 1.0,
+   "n_sim": 63,
+   "n_cand": 48,
+   "n_feasible": 36,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 12
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.4722,
+     "s": 0.80723,
+     "topk": 0.96216,
+     "cov": 0.1875,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w180",
+       "s": 0.97511,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.94922,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.66044,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3582,
+     "s": 0.83571,
+     "topk": 0.98214,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.9825,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.98178,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w180",
+       "s": 0.98044,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1696,
+     "s": 0.83049,
+     "topk": 0.97561,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 16,
+     "n_feasible": 12,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w180",
+       "s": 0.97919,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.97203,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.96531,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.78,
+   "error": ""
+  },
+  {
+   "object": "tomato_soup_can",
+   "s_o": 0.82928,
+   "hold": 1.0,
+   "n_sim": 58,
+   "n_cand": 48,
+   "n_feasible": 40,
+   "main_reason": "",
+   "reasons": {},
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5362,
+     "s": 0.8317,
+     "topk": 0.99796,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99986,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.99606,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w0",
+       "s": 0.92078,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.4638,
+     "s": 0.82647,
+     "topk": 0.98101,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.98856,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.97345,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+26_top_w270",
+       "s": 0.93464,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 5.94,
+   "error": ""
+  },
+  {
+   "object": "tuna_fish_can",
+   "s_o": 0.8205,
+   "hold": 1.0,
+   "n_sim": 79,
+   "n_cand": 72,
+   "n_feasible": 52,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {
+    "blocked_far_table": 20
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5163,
+     "s": 0.83791,
+     "topk": 0.96405,
+     "cov": 0.3333,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 16,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.96861,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s-21_top_w180",
+       "s": 0.9595,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.94991,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.357,
+     "s": 0.8036,
+     "topk": 0.942,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 16,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.94617,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w0",
+       "s": 0.93783,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.65173,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1267,
+     "s": 0.7972,
+     "topk": 0.94442,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P2_s+0_top_w0",
+       "s": 0.99611,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w90",
+       "s": 0.89272,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_top_w270",
+       "s": 0.87383,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 8.83,
+   "error": ""
+  },
+  {
+   "object": "windex_bottle",
+   "s_o": 0.73555,
+   "hold": 1.0,
+   "n_sim": 90,
+   "n_cand": 72,
+   "n_feasible": 64,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 3,
+    "no_entry": 1
+   },
+   "blocked": {
+    "blocked_far_table": 8
+   },
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.5409,
+     "s": 0.67104,
+     "topk": 0.79714,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.93,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+68_top_w90",
+       "s": 0.66427,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.63954,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.3585,
+     "s": 0.81099,
+     "topk": 0.98249,
+     "cov": 0.125,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 20,
+     "grasps": [
+      {
+       "label": "P1_s-68_top_w270",
+       "s": 0.98394,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.98103,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s-68_top_w90",
+       "s": 0.97203,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 2,
+     "pi": 0.1006,
+     "s": 0.81357,
+     "topk": 0.97529,
+     "cov": 0.1667,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P2_s-68_top_w90",
+       "s": 0.9765,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s-68_top_w270",
+       "s": 0.97408,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P2_s+0_side180_w90",
+       "s": 0.33518,
+       "succ": 1,
+       "n_tr": 3,
+       "hold": 0.3333,
+       "n_sim": 2,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 9.87,
+   "error": ""
+  },
+  {
+   "object": "wood_block",
+   "s_o": 0.84174,
+   "hold": 1.0,
+   "n_sim": 66,
+   "n_cand": 48,
+   "n_feasible": 48,
+   "main_reason": "slip",
+   "reasons": {
+    "slip": 1
+   },
+   "blocked": {},
+   "poses": [
+    {
+     "pose": 0,
+     "pi": 0.514,
+     "s": 0.83469,
+     "topk": 0.99128,
+     "cov": 0.2083,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P0_s+0_top_w270",
+       "s": 0.99158,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+0_top_w90",
+       "s": 0.99097,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P0_s+52_top_w270",
+       "s": 0.64814,
+       "succ": 2,
+       "n_tr": 3,
+       "hold": 0.6667,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    },
+    {
+     "pose": 1,
+     "pi": 0.486,
+     "s": 0.84921,
+     "topk": 0.99901,
+     "cov": 0.25,
+     "hold": 1.0,
+     "n_cand": 24,
+     "n_feasible": 24,
+     "grasps": [
+      {
+       "label": "P1_s+0_top_w270",
+       "s": 0.99972,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+0_top_w90",
+       "s": 0.9983,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      },
+      {
+       "label": "P1_s+52_top_w90",
+       "s": 0.93611,
+       "succ": 3,
+       "n_tr": 3,
+       "hold": 1.0,
+       "n_sim": 3,
+       "nominal": 1
+      }
+     ]
+    }
+   ],
+   "t": 6.99,
+   "error": ""
+  }
+ ]
+}

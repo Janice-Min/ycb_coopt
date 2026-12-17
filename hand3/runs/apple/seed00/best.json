@@ -1,0 +1,285 @@
+{
+ "design": {
+  "pair_spacing_mm": 76.8153295794228,
+  "thumb_gap_mm": 59.50957685039944,
+  "pair_open_deg": 1.6139006825050495,
+  "thumb_open_deg": 31.777709033449884,
+  "pair_toein_deg": 37.741719872643515,
+  "pair_splay_deg": 19.70380292762468,
+  "thumb_yaw_deg": -12.710976638734591,
+  "pair_L1_mm": 50.00221153342268,
+  "pair_L2_mm": 39.40929425967334,
+  "thumb_L1_mm": 62.487527703314605,
+  "thumb_L2_mm": 36.658537919817256,
+  "pair_d_mm": 34.14600303568403,
+  "thumb_d_mm": 23.448251444750007
+ },
+ "eval": 596,
+ "gen": 55,
+ "J": 0.92813,
+ "J_grasp": 0.92813,
+ "size": 0.6177,
+ "per_pose": [
+  {
+   "pose": 0,
+   "pi": 0.5686,
+   "topk": 1.0,
+   "cov": 0.6404
+  },
+  {
+   "pose": 1,
+   "pi": 0.4314,
+   "topk": 1.0,
+   "cov": 0.6411
+  }
+ ],
+ "n_sim": 58,
+ "n_feasible": 22,
+ "n_cand": 22,
+ "valid": true,
+ "reason": "",
+ "rows": [
+  {
+   "label": "P0_oblique_az0_w0",
+   "pose": 0,
+   "s": 0.99803,
+   "feasible": true,
+   "depth_mm": 118.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P0_oblique_az0_w180",
+   "pose": 0,
+   "s": 0.01372,
+   "feasible": true,
+   "depth_mm": 178.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P0_oblique_az180_w0",
+   "pose": 0,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 118.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P0_oblique_az180_w180",
+   "pose": 0,
+   "s": 0.01002,
+   "feasible": true,
+   "depth_mm": 178.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P0_oblique_az270_w0",
+   "pose": 0,
+   "s": 0.99328,
+   "feasible": true,
+   "depth_mm": 118.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P0_oblique_az270_w180",
+   "pose": 0,
+   "s": 0.01974,
+   "feasible": true,
+   "depth_mm": 178.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P0_oblique_az90_w0",
+   "pose": 0,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 118.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P0_oblique_az90_w180",
+   "pose": 0,
+   "s": 0.01772,
+   "feasible": true,
+   "depth_mm": 178.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P0_top_w0",
+   "pose": 0,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 112.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P0_top_w120",
+   "pose": 0,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 112.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P0_top_w240",
+   "pose": 0,
+   "s": 0.99142,
+   "feasible": true,
+   "depth_mm": 112.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P1_oblique_az0_w0",
+   "pose": 1,
+   "s": 0.99644,
+   "feasible": true,
+   "depth_mm": 117.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P1_oblique_az0_w180",
+   "pose": 1,
+   "s": 0.01376,
+   "feasible": true,
+   "depth_mm": 177.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P1_oblique_az180_w0",
+   "pose": 1,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 117.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P1_oblique_az180_w180",
+   "pose": 1,
+   "s": 0.0104,
+   "feasible": true,
+   "depth_mm": 177.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P1_oblique_az270_w0",
+   "pose": 1,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 117.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P1_oblique_az270_w180",
+   "pose": 1,
+   "s": 0.01313,
+   "feasible": true,
+   "depth_mm": 177.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P1_oblique_az90_w0",
+   "pose": 1,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 117.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P1_oblique_az90_w180",
+   "pose": 1,
+   "s": 0.01804,
+   "feasible": true,
+   "depth_mm": 177.5,
+   "blocked_by": "table",
+   "n_sim": 2,
+   "succ": 0,
+   "n_tr": 2
+  },
+  {
+   "label": "P1_top_w0",
+   "pose": 1,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 112.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P1_top_w120",
+   "pose": 1,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 112.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  },
+  {
+   "label": "P1_top_w240",
+   "pose": 1,
+   "s": 1.0,
+   "feasible": true,
+   "depth_mm": 112.5,
+   "blocked_by": "table",
+   "n_sim": 3,
+   "succ": 3,
+   "n_tr": 3
+  }
+ ]
+}

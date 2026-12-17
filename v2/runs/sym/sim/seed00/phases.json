@@ -1,0 +1,22 @@
+[
+ {
+  "phase": "ALL",
+  "which": "all",
+  "budget": 1200,
+  "start_J": null,
+  "restarts": [
+   {
+    "restart": 0,
+    "popsize": 11,
+    "at_eval": 0
+   },
+   {
+    "restart": 1,
+    "popsize": 22,
+    "at_eval": 1100
+   }
+  ],
+  "end_J": 0.24103220512820514,
+  "used": 1200
+ }
+]

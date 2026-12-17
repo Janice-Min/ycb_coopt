@@ -1,0 +1,77 @@
+[
+ {
+  "phase": "K",
+  "which": "K",
+  "budget": 405,
+  "start_J": null,
+  "restarts": [
+   {
+    "restart": 0,
+    "popsize": 8,
+    "at_eval": 0
+   }
+  ],
+  "end_J": 0.1095150128205128,
+  "used": 405
+ },
+ {
+  "phase": "P",
+  "which": "P",
+  "budget": 788,
+  "start_J": 0.1095150128205128,
+  "restarts": [
+   {
+    "restart": 0,
+    "popsize": 10,
+    "at_eval": 412
+   },
+   {
+    "restart": 1,
+    "popsize": 20,
+    "at_eval": 922
+   }
+  ],
+  "end_J": 0.1690402692307692,
+  "used": 788,
+  "controls": [
+   {
+    "label": "ctrl_no_pad",
+    "J": 0.1095150128205128
+   },
+   {
+    "label": "ctrl_flat_2mm",
+    "J": 0.08337960256410257
+   },
+   {
+    "label": "ctrl_flat_4mm",
+    "J": 0.08568129487179486
+   },
+   {
+    "label": "ctrl_flat_6mm",
+    "J": 0.07975456410256408
+   },
+   {
+    "label": "ctrl_flat_8mm",
+    "J": 0.06541396153846155
+   },
+   {
+    "label": "ctrl_flat_10mm",
+    "J": 0.05246119230769231
+   },
+   {
+    "label": "ctrl_start_pad",
+    "J": 0.07498494871794872
+   }
+  ],
+  "best_control": {
+   "label": "ctrl_no_pad",
+   "J": 0.1095150128205128,
+   "design": {
+    "L_total_mm": 65.03637463339494,
+    "ratio": 0.6314380822464163,
+    "G_mm": 50.36773450324988,
+    "th_open_deg": 44.64956434410912
+   }
+  }
+ }
+]
